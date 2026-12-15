@@ -1,0 +1,26 @@
+tool_key,tool_name,category,study_count,study_ids
+ArcGIS,ArcGIS,GIS & spatial analysis,19,S0004;S0102;S0134;S0152;S0214;S0248;S0263;S0268;S0276;S0279;S0281;S0282;S0283;S0284;S0291;S1625;S1843;S3024;S5170
+QGIS,QGIS,GIS & spatial analysis,1,S0022
+GeoDa,GeoDa,GIS & spatial analysis,2,S0134;S0281
+sDNA,sDNA,GIS & spatial analysis,2,S0268;S0291
+Python,Python,Statistics & programming,10,S0102;S0194;S0268;S0269;S0283;S1625;S3024;S3110;S5170;S5749
+R,R,Statistics & programming,3,S3110;S5749;S7156
+Stata,Stata,Statistics & programming,1,S0231
+SPSS,SPSS,Statistics & programming,1,S0102
+MATLAB,MATLAB,Statistics & programming,1,S0194
+NVivo,NVivo,Statistics & programming,1,S0016
+sklearn,scikit-learn,ML/DL frameworks & annotation,5,S0268;S0269;S0291;S3110;S3436
+PyTorch,PyTorch,ML/DL frameworks & annotation,3,S0050;S0281;S1625
+TF,TensorFlow / Keras,ML/DL frameworks & annotation,3,S0050;S0263;S4045
+MMSeg,MMSegmentation,ML/DL frameworks & annotation,1,S0113
+OpenCV,OpenCV,ML/DL frameworks & annotation,2,S0263;S0281
+Optuna,Optuna,ML/DL frameworks & annotation,1,S0081
+Labelme,Labelme,ML/DL frameworks & annotation,3,S0113;S0264;S4045
+Tesseract,Tesseract OCR,ML/DL frameworks & annotation,1,S0263
+SnowNLP,SnowNLP,ML/DL frameworks & annotation,1,S0016
+GSV,Google Street View API,Map & street-view APIs,4,S0231;S3419;S3572;S4723
+Baidu,Baidu Maps API,Map & street-view APIs,2,S0081;S0258
+Amap,Amap API,Map & street-view APIs,1,S3024
+OSMnx,OSMnx,Map & street-view APIs,1,S0081
+VLM_API_1,Vision-language API (GPT-4 family),Foundation-model APIs,2,S0258;S4723
+VLM_API_2,Vision-language API (Anthropic family),Foundation-model APIs,1,S0258

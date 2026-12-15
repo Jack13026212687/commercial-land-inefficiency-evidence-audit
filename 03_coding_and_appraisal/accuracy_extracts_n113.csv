@@ -1,0 +1,114 @@
+study_id,citation,archetype_code,validation_type,metric_class,metric_value,out_of_sample,is_transfer,in_n451_corpus,evidence_tier,metric_note
+S0004,"Duan et al., 2020",A,external,Recall,0.857,True,False,False,3,Detection rate (recall): Wuhan and Shenyang across two dates and combined
+S0004,"Duan et al., 2020",A,external,Recall,0.429,True,False,False,3,Detection rate (recall): Wuhan and Shenyang across two dates and combined
+S0004,"Duan et al., 2020",A,external,Recall,1.0,True,False,False,3,Detection rate (recall): Wuhan and Shenyang across two dates and combined
+S0004,"Duan et al., 2020",A,external,Recall,0.455,True,False,False,3,Detection rate (recall): Wuhan and Shenyang across two dates and combined
+S0004,"Duan et al., 2020",A,external,Recall,0.909,True,False,False,3,Detection rate (recall): Wuhan and Shenyang across two dates and combined
+S0004,"Duan et al., 2020",A,external,Recall,0.909,True,False,False,3,Detection rate (recall): Wuhan and Shenyang across two dates and combined
+S0022,"Xu & Ehlers, 2022",A,field,OA,0.963,True,False,False,2,"Unattended/reserve land OA 96.3%; Osnabrueck transport 96.0%, natural 86.9%, brownfield 69.2%"
+S0022,"Xu & Ehlers, 2022",A,field,OA,0.96,True,False,False,2,"Unattended/reserve land OA 96.3%; Osnabrueck transport 96.0%, natural 86.9%, brownfield 69.2%"
+S0022,"Xu & Ehlers, 2022",A,field,OA,0.869,True,False,False,2,"Unattended/reserve land OA 96.3%; Osnabrueck transport 96.0%, natural 86.9%, brownfield 69.2%"
+S0022,"Xu & Ehlers, 2022",A,field,OA,0.692,True,False,False,2,"Unattended/reserve land OA 96.3%; Osnabrueck transport 96.0%, natural 86.9%, brownfield 69.2%"
+S0050,"Kim et al., 2025",F,internal,R2,0.8209,True,False,True,1,Swin Transformer R^2 = 0.8209 (test split or 10-fold CV)
+S0050,"Kim et al., 2025",F,internal,R2,0.5646,False,False,True,0,"Spatial lag pseudo-R^2 0.5646, OLS R^2 0.4983 (in-sample explanatory)"
+S0050,"Kim et al., 2025",F,internal,R2,0.4983,False,False,True,0,"Spatial lag pseudo-R^2 0.5646, OLS R^2 0.4983 (in-sample explanatory)"
+S0081,"Zhang et al., 2026",F,internal,R2,0.821,True,False,False,1,EfficientNetV2 test R^2 0.821; GW-XGBoost R^2 0.672
+S0081,"Zhang et al., 2026",F,internal,R2,0.672,True,False,False,1,EfficientNetV2 test R^2 0.821; GW-XGBoost R^2 0.672
+S0101,"Ni et al., 2023",G,internal,OA,0.9536,True,False,False,1,OUA/RUA overall accuracy after smoothing 95.36%
+S0101,"Ni et al., 2023",G,internal,Kappa,0.91,True,False,False,1,Kappa after smoothing 0.91
+S0102,"Li et al., 2022",A,none,R2,0.59,False,False,False,0,Social/economic/cultural vitality R^2 (in-sample)
+S0102,"Li et al., 2022",A,none,R2,0.423,False,False,False,0,Social/economic/cultural vitality R^2 (in-sample)
+S0102,"Li et al., 2022",A,none,R2,0.409,False,False,False,0,Social/economic/cultural vitality R^2 (in-sample)
+S0103,"Xi et al., 2025",E,internal,R2,0.944,True,False,True,1,BP neural network residential/industrial/commercial R^2 (7:3 split)
+S0103,"Xi et al., 2025",E,internal,R2,0.922,True,False,True,1,BP neural network residential/industrial/commercial R^2 (7:3 split)
+S0103,"Xi et al., 2025",E,internal,R2,0.928,True,False,True,1,BP neural network residential/industrial/commercial R^2 (7:3 split)
+S0113,"Hu & Zhuang, 2024",B,internal,mAP,0.698,True,False,False,1,Segformer mIoU 0.698 (temporal extrapolation test set)
+S0113,"Hu & Zhuang, 2024",B,internal,F,0.816,True,False,False,1,Segformer mDice 0.816
+S0139,"Wang et al., 2024",B,field,F,0.888,True,False,True,2,"F2 score: urban vacant land 88.8%, spatial disorder 71.1%, derelict buildings 82.3%"
+S0139,"Wang et al., 2024",B,field,F,0.711,True,False,True,2,"F2 score: urban vacant land 88.8%, spatial disorder 71.1%, derelict buildings 82.3%"
+S0139,"Wang et al., 2024",B,field,F,0.823,True,False,True,2,"F2 score: urban vacant land 88.8%, spatial disorder 71.1%, derelict buildings 82.3%"
+S0152,"Liu et al., 2020",A,external,Recall,1.0,True,False,True,3,"Planned night landmarks 4/4, commercial hubs 5/9, living circles 8/9 matched"
+S0152,"Liu et al., 2020",A,external,Recall,0.556,True,False,True,3,"Planned night landmarks 4/4, commercial hubs 5/9, living circles 8/9 matched"
+S0152,"Liu et al., 2020",A,external,Recall,0.889,True,False,True,3,"Planned night landmarks 4/4, commercial hubs 5/9, living circles 8/9 matched"
+S0214,"Xiao et al., 2025",E,external,OA,0.825,True,False,True,3,GraphSAGE OA 82.5%
+S0214,"Xiao et al., 2025",E,external,Kappa,0.79,True,False,True,3,GraphSAGE Kappa 0.79
+S0220,"Yue et al., 2019",A,external,R2,0.734,True,False,False,3,Linear regression R^2 against mobile base-station call volume (external data)
+S0220,"Yue et al., 2019",A,external,R2,0.6862,True,False,False,3,Linear regression R^2 against mobile base-station call volume (external data)
+S0231,"Naik et al., 2017",F,external,OA,0.74,True,False,False,3,Sign agreement between student auditors and Streetchange 74%
+S0257,"Ni et al., 2024",G,external,OA,0.7837,True,False,False,3,"Overall accuracy 78.37%; Lianjia Beijing 78.36%, Shanghai 75.19%"
+S0257,"Ni et al., 2024",G,external,OA,0.7836,True,False,False,3,"Overall accuracy 78.37%; Lianjia Beijing 78.36%, Shanghai 75.19%"
+S0257,"Ni et al., 2024",G,external,OA,0.7519,True,False,False,3,"Overall accuracy 78.37%; Lianjia Beijing 78.36%, Shanghai 75.19%"
+S0257,"Ni et al., 2024",G,external,Kappa,0.57,True,False,False,3,"Kappa 0.57; Lianjia Beijing 0.57, Shanghai 0.49"
+S0257,"Ni et al., 2024",G,external,Kappa,0.57,True,False,False,3,"Kappa 0.57; Lianjia Beijing 0.57, Shanghai 0.49"
+S0257,"Ni et al., 2024",G,external,Kappa,0.49,True,False,False,3,"Kappa 0.57; Lianjia Beijing 0.57, Shanghai 0.49"
+S0257,"Ni et al., 2024",G,external,F,0.79,True,False,False,3,OUA/RUA F1 0.79 / 0.78
+S0257,"Ni et al., 2024",G,external,F,0.78,True,False,False,3,OUA/RUA F1 0.79 / 0.78
+S0258,"Yao et al., 2026",F,external,R2,0.319,True,False,False,3,R^2 between vision-language model scores and human ratings across six dimensions
+S0258,"Yao et al., 2026",F,external,R2,0.517,True,False,False,3,R^2 between vision-language model scores and human ratings across six dimensions
+S0258,"Yao et al., 2026",F,external,R2,0.374,True,False,False,3,R^2 between vision-language model scores and human ratings across six dimensions
+S0258,"Yao et al., 2026",F,external,R2,0.221,True,False,False,3,R^2 between vision-language model scores and human ratings across six dimensions
+S0258,"Yao et al., 2026",F,external,R2,0.273,True,False,False,3,R^2 between vision-language model scores and human ratings across six dimensions
+S0258,"Yao et al., 2026",F,external,R2,0.291,True,False,False,3,R^2 between vision-language model scores and human ratings across six dimensions
+S0263,"Li & Long, 2024",B,internal,OA,0.85,False,False,True,0,Storefront status accuracy 85.0% across labeled storefronts (independent holdout unspecified)
+S0263,"Li & Long, 2024",B,internal,Kappa,0.71,False,False,True,0,Kappa 0.71
+S0263,"Li & Long, 2024",B,internal,R2,0.412,False,False,True,0,OLS adjusted R^2 0.412 (in-sample)
+S0264,"Yu et al., 2025",B,internal,mAP,0.801,True,False,False,1,YOLOv11-AdditiveBlock all-class mAP 0.801 (holdout test set)
+S0268,"Liu et al., 2026",C,internal,R2,0.834,True,False,True,1,Random forest test R^2 0.834; 5-fold CV 0.851
+S0268,"Liu et al., 2026",C,internal,R2,0.851,True,False,True,1,Random forest test R^2 0.834; 5-fold CV 0.851
+S0269,"Wang et al., 2025",B,internal,mAP,0.8622,True,False,True,1,Internal test mAP@0.5 86.22%
+S0269,"Wang et al., 2025",B,internal,mAP,0.8014,True,True,True,3,Cross-scene external test mAP@0.5 80.14%
+S0269,"Wang et al., 2025",B,internal,R2,0.9062,True,False,True,1,Vitality random forest R^2 0.9062
+S0273,"Deng & Ma, 2015",D,internal,OA,0.8044,True,False,False,1,Test-set overall accuracy 80.44%
+S0273,"Deng & Ma, 2015",D,internal,Kappa,0.61,True,False,False,1,Kappa 0.61
+S0273,"Deng & Ma, 2015",D,internal,AUC,0.8,True,False,False,1,ROC-AUC 0.80
+S0273,"Deng & Ma, 2015",D,internal,R2,0.474,False,False,False,0,Block-group OLS adjusted R^2 0.474 (in-sample)
+S0279,"Zeng et al., 2025",B,field,R2,0.82,True,False,False,2,R^2 = 0.82 against field check of 300 residential neighborhoods
+S0279,"Zeng et al., 2025",B,field,OA,0.92,True,False,False,2,Reported vacancy detection accuracy 92%
+S0280,"Tang & Ta, 2022",D,none,R2,0.579,False,False,False,0,Adjusted R^2 (in-sample)
+S0280,"Tang & Ta, 2022",D,none,R2,0.159,False,False,False,0,Adjusted R^2 (in-sample)
+S0280,"Tang & Ta, 2022",D,none,R2,0.0927,False,False,False,0,Adjusted R^2 (in-sample)
+S0281,"Zhang et al., 2026",C,internal,R2,0.682,True,False,False,1,Random forest daytime/nighttime R^2 (test set)
+S0281,"Zhang et al., 2026",C,internal,R2,0.673,True,False,False,1,Random forest daytime/nighttime R^2 (test set)
+S0281,"Zhang et al., 2026",C,internal,R2,0.61,False,False,False,0,OLS and spatial lag R^2 (in-sample)
+S0281,"Zhang et al., 2026",C,internal,R2,0.614,False,False,False,0,OLS and spatial lag R^2 (in-sample)
+S0281,"Zhang et al., 2026",C,internal,R2,0.798,False,False,False,0,OLS and spatial lag R^2 (in-sample)
+S0281,"Zhang et al., 2026",C,internal,R2,0.808,False,False,False,0,OLS and spatial lag R^2 (in-sample)
+S0283,"Liu et al., 2025",E,field,OA,0.843,True,False,False,2,Neighborhood / urban-village accuracy (sampled field verification)
+S0283,"Liu et al., 2025",E,field,OA,0.875,True,False,False,2,Neighborhood / urban-village accuracy (sampled field verification)
+S0283,"Liu et al., 2025",E,field,OA,0.5,True,True,False,3,Citywide transfer accuracy ~0.5 (reported in Discussion)
+S0283,"Liu et al., 2025",E,field,Kappa,0.637,True,False,False,2,Neighborhood / urban-village Kappa
+S0283,"Liu et al., 2025",E,field,Kappa,0.721,True,False,False,2,Neighborhood / urban-village Kappa
+S0288,"Du et al., 2018",D,internal,R2,0.603,True,False,False,1,Model 2 leave-one-out predictive R^2 0.603
+S0288,"Du et al., 2018",D,internal,R2,0.703,False,False,False,0,Model 2 in-sample R^2 0.703
+S0291,"Jin et al., 2023",E,field,OA,0.87,True,False,True,2,Residential/commercial/industrial accuracy (field sample)
+S0291,"Jin et al., 2023",E,field,OA,0.91,True,False,True,2,Residential/commercial/industrial accuracy (field sample)
+S0291,"Jin et al., 2023",E,field,OA,0.84,True,False,True,2,Residential/commercial/industrial accuracy (field sample)
+S0291,"Jin et al., 2023",E,field,Kappa,0.71,True,False,True,2,Residential/commercial/industrial Kappa
+S0291,"Jin et al., 2023",E,field,Kappa,0.77,True,False,True,2,Residential/commercial/industrial Kappa
+S0291,"Jin et al., 2023",E,field,Kappa,0.68,True,False,True,2,Residential/commercial/industrial Kappa
+S1625,"Wang & Long, 2026",B,internal,F,0.76,True,False,False,1,FastSAM-X F2 0.76
+S1847,"Zhao et al., 2023",C,internal,OA,0.9305,True,False,True,1,Random forest accuracy 93.05%
+S3024,"Yao et al., 2024",C,internal,OA,0.83,True,False,False,1,Test accuracy 83% (balanced 7:3 split)
+S3110,"Miao et al., 2025",G,internal,OA,0.8869,True,False,False,1,Random forest test accuracy 88.69%
+S3436,"Nathvani et al., 2025",B,internal,R2,0.38,False,False,False,0,Multivariate OLS adjusted R^2 38% (in-sample)
+S4045,"Li et al., 2023",B,internal,OA,0.838,True,False,False,1,Test overall accuracy 83.8% (145/173)
+S4723,"Howell et al., 2026",F,external,R2,0.6,True,False,False,3,"GPT-4o R^2 against external ACS poverty, tree canopy, and street index benchmarks"
+S4723,"Howell et al., 2026",F,external,R2,0.4,True,False,False,3,"GPT-4o R^2 against external ACS poverty, tree canopy, and street index benchmarks"
+S4723,"Howell et al., 2026",F,external,R2,0.61,True,False,False,3,"GPT-4o R^2 against external ACS poverty, tree canopy, and street index benchmarks"
+S5163,"Wen et al., 2026",C,internal,R2,0.697,True,False,False,1,XGBoost R^2 0.697 (spatial-block cross-validation)
+S5163,"Wen et al., 2026",C,internal,AUC,0.979,True,False,False,1,Polarization classification AUC 0.979
+S5170,"Ruan et al., 2025",C,internal,R2,0.18,False,False,False,0,Multiple linear regression adjusted R^2 0.18 (in-sample baseline)
+S5749,"Gianoli, 2026",C,internal,R2,0.9017,True,False,False,1,Test-set R^2 0.9017
+S6614,"Wang et al., 2026",C,external,OA,0.972,True,False,False,3,Nanjing overall accuracy 97.2%
+S6614,"Wang et al., 2026",C,external,OA,0.947,True,True,False,3,"Cross-city transfer OA: Changzhou 94.7%, Suzhou 92.4%"
+S6614,"Wang et al., 2026",C,external,OA,0.924,True,True,False,3,"Cross-city transfer OA: Changzhou 94.7%, Suzhou 92.4%"
+S6614,"Wang et al., 2026",C,external,F,0.963,True,False,False,3,Nanjing F1 96.3%
+S6614,"Wang et al., 2026",C,external,F,0.801,True,True,False,3,"Cross-city transfer F1: Changzhou 80.1%, Suzhou 75.0%"
+S6614,"Wang et al., 2026",C,external,F,0.75,True,True,False,3,"Cross-city transfer F1: Changzhou 80.1%, Suzhou 75.0%"
+S7156,"Taecharungroj & Ntounis, 2025",C,internal,R2,0.5,True,False,True,1,Random forest CV R^2 0.50; test R^2 0.67
+S7156,"Taecharungroj & Ntounis, 2025",C,internal,R2,0.67,True,False,True,1,Random forest CV R^2 0.50; test R^2 0.67
+S7178,"Li et al., 2025",C,internal,R2,0.7,True,False,False,1,Economic/interaction/population R^2 (10-fold CV)
+S7178,"Li et al., 2025",C,internal,R2,0.895,True,False,False,1,Economic/interaction/population R^2 (10-fold CV)
+S7178,"Li et al., 2025",C,internal,R2,0.744,True,False,False,1,Economic/interaction/population R^2 (10-fold CV)
+S8560,"Alpherts et al., 2025",G,internal,F,0.794,True,False,False,1,AMS-Buildings / Trees F1 (test set)
+S8560,"Alpherts et al., 2025",G,internal,F,0.885,True,False,False,1,AMS-Buildings / Trees F1 (test set)

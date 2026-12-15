@@ -1,0 +1,16 @@
+record_id,doi,abstract_coded_validation,fulltext_coded_validation,fulltext_evidence_note
+V2-00678,10.3390/buildings14051240,none,none,On-site video recording serves as primary data collection rather than outcome validation.
+V2-00838,10.3390/su15108300,none,internal,Period-split t-tests and Chow tests evaluate coefficient stability (robustness check).
+V2-00726,10.3390/su15129525,none,none,Parcel classification by observed status without verification of classification accuracy; field check not specified.
+V2-00546,10.3390/buildings15091522,none,internal,Cross-subset holdout evaluation reporting mAP = 0.678.
+V2-01270,10.3390/urbansci10030137,none,none,Qualitative thematic saturation and triangulation; no quantitative accuracy validation.
+Z214,10.3390/ijgi14010023,none,none,Elbow method and silhouette coefficient used only to choose cluster count.
+V2-00246,10.3390/su18126341,internal,internal,"30% holdout test, 5-fold cross-validation (R^2 = 0.851 +/- 0.021), residual Moran's I, and bandwidth sensitivity."
+V2-00443,10.3390/su182010482,none,internal,Sentiment labels checked against 100 manually annotated posts; segmentation checked against 30 labeled images.
+V2-00900,10.3390/su11102742,none,external,Net supply trends compared against independent Tokyo Metropolitan Government statistical series.
+V2-01383,10.3390/su13063302,none,none,ANOVA tests between-cluster differences only; no external or holdout validation.
+V2-01167,10.3390/su13148023,none,internal,Covariate balance tests between treated and control areas (design-level internal check).
+V2-00776,10.1371/journal.pone.0332335,none,internal,Pooled OLS versus fixed-effects and SAR versus SEM comparisons with Lagrange Multiplier tests.
+V2-00576,10.1371/journal.pclm.0000841,none,internal,Holdout validation fold used to monitor model performance.
+V2-01077,10.1057/s41599-026-08148-1,none,external,Online attention compared with independently measured footfall across 47 districts (Spearman rho = 0.616).
+V2-01889,10.1007/s44213-024-00028-1,none,none,Reports bivariate correlation coefficients only; no result validation.

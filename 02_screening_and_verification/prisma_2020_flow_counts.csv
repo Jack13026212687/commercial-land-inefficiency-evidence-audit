@@ -1,0 +1,19 @@
+stage,item,count,notes
+Identification,Web of Science Core Collection (W1),1742,Database search executed 2026-11-05
+Identification,Scopus (S1),2061,"2,063 hits reported; 2,061 valid records exported"
+Identification,OpenAlex (REST API),3560,Unique records exported on 2026-11-05
+Identification,Semantic Scholar (Bulk API),2274,Unique records exported on 2026-11-05
+Identification,"CNKI (C2=68, C4=2)",70,"PKU Core, CSSCI, and CSCD journals"
+Identification,Total database records identified,9707,Sum of five databases
+Identification,Duplicates removed before screening,4096,Deduplicated by DOI and normalized title
+Screening,Unique database records screened,5611,"9,707 - 4,096"
+Screening,Excluded at title screening stage,3700,Clearly outside commercial urban-land scope
+Screening,Records assessed by title and abstract,1911,"5,611 - 3,700 (includes 250-record calibration set)"
+Screening,Excluded at title-and-abstract stage (incl. second-round borderline review),1456,"1,287 initial + 169 second-round borderline exclusions"
+Eligibility,Database records remaining after abstract screening,455,"1,911 - 1,456"
+Eligibility,Pending full-text retrieval (not included in N=451),9,Documented in pending_fulltext_adjudication_n9.csv
+Eligibility,Coding-stage duplicates removed,5,4 cross-language/database pairs + 1 cross-source overlap
+Included,Included from database searches,441,455 - 9 - 5
+Identification (Other),Additional records from curated author library,29,30 candidate records minus 1 duplicate with database corpus
+Included (Other),Included from curated author library,10,19 excluded under E1/E2/E3
+Included (Total),Total included empirical studies (N),451,441 database + 10 author library (429 title/abstract coded; 22 full-text coded)

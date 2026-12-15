@@ -1,0 +1,7 @@
+removed_id,retained_id,duplicate_basis
+V2-03414,V2-02355,Cross-database duplicate removed during coding merge
+V2-05545,V2-02478,Cross-database duplicate removed during coding merge
+V2-05547,V2-01953,Identical Chinese title across database exports
+V2-05570,V2-01985,Identical Chinese title across database exports
+V2-05574,V2-02010,Identical Chinese title across database exports
+Z1839,V2-05552,Author-library record matching database record (deduplicated at merge)

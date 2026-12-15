@@ -1,0 +1,541 @@
+study_id,citation,pipeline_archetype,operationalization_type,figure_id,chart_type,evidence_function,shows_uncertainty,spatial_unit
+S0257,"Ni et al., 2024",G. Multi-temporal and quasi-experimental,O6. Temporal change process,Fig. 1,study_area_map,context,False,地级单元/城市边界
+S0257,"Ni et al., 2024",G. Multi-temporal and quasi-experimental,O6. Temporal change process,Fig. 2,framework_flowchart,framework,False,
+S0257,"Ni et al., 2024",G. Multi-temporal and quasi-experimental,O6. Temporal change process,Fig. 3,box_violin_distribution,data_input,False,
+S0257,"Ni et al., 2024",G. Multi-temporal and quasi-experimental,O6. Temporal change process,Fig. 4,box_violin_distribution,prediction_performance,True,
+S0257,"Ni et al., 2024",G. Multi-temporal and quasi-experimental,O6. Temporal change process,Fig. 5,box_violin_distribution,uncertainty_sensitivity,True,验证城市
+S0257,"Ni et al., 2024",G. Multi-temporal and quasi-experimental,O6. Temporal change process,Fig. 6,bar_column,validation_groundtruth,False,城市
+S0257,"Ni et al., 2024",G. Multi-temporal and quasi-experimental,O6. Temporal change process,Fig. 7,classification_map,descriptive_pattern,False,30 m 像元
+S0257,"Ni et al., 2024",G. Multi-temporal and quasi-experimental,O6. Temporal change process,Fig. 8,classification_map,case_illustration,False,30 m 像元
+S0257,"Ni et al., 2024",G. Multi-temporal and quasi-experimental,O6. Temporal change process,Fig. 9,classification_map,case_illustration,False,30 m 像元
+S0257,"Ni et al., 2024",G. Multi-temporal and quasi-experimental,O6. Temporal change process,Fig. 10,choropleth_map,descriptive_pattern,False,省级行政区
+S0257,"Ni et al., 2024",G. Multi-temporal and quasi-experimental,O6. Temporal change process,Fig. 11,choropleth_map,descriptive_pattern,False,地级市
+S0257,"Ni et al., 2024",G. Multi-temporal and quasi-experimental,O6. Temporal change process,Fig. 12,bar_column,descriptive_pattern,False,EULUC 一级用地类别
+S5749,"Gianoli, 2026",C. Supervised prediction and interpretation,O7. Ratio and causal effect,Fig. 1,study_area_map,context,False,城市中心
+S5749,"Gianoli, 2026",C. Supervised prediction and interpretation,O7. Ratio and causal effect,Fig. 2,matrix_heatmap,descriptive_pattern,False,
+S5749,"Gianoli, 2026",C. Supervised prediction and interpretation,O7. Ratio and causal effect,Fig. 3,scatter_correlation,descriptive_pattern,False,
+S5749,"Gianoli, 2026",C. Supervised prediction and interpretation,O7. Ratio and causal effect,Fig. 4,dependence_pdp,explanation_drivers,False,
+S5749,"Gianoli, 2026",C. Supervised prediction and interpretation,O7. Ratio and causal effect,Fig. 5,shap_summary,explanation_drivers,False,
+S5749,"Gianoli, 2026",C. Supervised prediction and interpretation,O7. Ratio and causal effect,Fig. 6,other,explanation_drivers,False,
+S5749,"Gianoli, 2026",C. Supervised prediction and interpretation,O7. Ratio and causal effect,Fig. 7,bar_column,explanation_drivers,True,
+S5749,"Gianoli, 2026",C. Supervised prediction and interpretation,O7. Ratio and causal effect,Fig. 8,bar_column,explanation_drivers,True,
+S5749,"Gianoli, 2026",C. Supervised prediction and interpretation,O7. Ratio and causal effect,Fig. 9,dependence_pdp,explanation_drivers,False,
+S5749,"Gianoli, 2026",C. Supervised prediction and interpretation,O7. Ratio and causal effect,Fig. 10,dependence_pdp,explanation_drivers,False,
+S5749,"Gianoli, 2026",C. Supervised prediction and interpretation,O7. Ratio and causal effect,Fig. 11,dependence_pdp,explanation_drivers,False,
+S5749,"Gianoli, 2026",C. Supervised prediction and interpretation,O7. Ratio and causal effect,Fig. 12,dependence_pdp,explanation_drivers,False,
+S1847,"Zhao et al., 2023",C. Supervised prediction and interpretation,O3. Single-proxy activity,图 1,study_area_map,context,False,
+S1847,"Zhao et al., 2023",C. Supervised prediction and interpretation,O3. Single-proxy activity,图 2,line_timeseries,temporal_change,False,
+S1847,"Zhao et al., 2023",C. Supervised prediction and interpretation,O3. Single-proxy activity,图 3,density_heat_map,temporal_change,False,店铺点
+S1847,"Zhao et al., 2023",C. Supervised prediction and interpretation,O3. Single-proxy activity,图 4,density_heat_map,temporal_change,False,店铺点
+S1847,"Zhao et al., 2023",C. Supervised prediction and interpretation,O3. Single-proxy activity,图 5,choropleth_map,temporal_change,False,店铺点
+S1847,"Zhao et al., 2023",C. Supervised prediction and interpretation,O3. Single-proxy activity,图 6,line_timeseries,temporal_change,False,
+S1847,"Zhao et al., 2023",C. Supervised prediction and interpretation,O3. Single-proxy activity,图 7,dependence_pdp,explanation_drivers,False,
+S1847,"Zhao et al., 2023",C. Supervised prediction and interpretation,O3. Single-proxy activity,图 8,framework_flowchart,framework,False,
+S7156,"Taecharungroj & Ntounis, 2025",C. Supervised prediction and interpretation,O3. Single-proxy activity,Figure 1,data_sample_display,data_input,False,计数器 400 m 缓冲区
+S7156,"Taecharungroj & Ntounis, 2025",C. Supervised prediction and interpretation,O3. Single-proxy activity,Figure 2,feature_importance,explanation_drivers,False,
+S7156,"Taecharungroj & Ntounis, 2025",C. Supervised prediction and interpretation,O3. Single-proxy activity,Figure 3,dependence_pdp,explanation_drivers,False,
+S7156,"Taecharungroj & Ntounis, 2025",C. Supervised prediction and interpretation,O3. Single-proxy activity,Figure 4,dependence_pdp,explanation_drivers,False,
+S7156,"Taecharungroj & Ntounis, 2025",C. Supervised prediction and interpretation,O3. Single-proxy activity,Figure S1–S2,study_area_map,context,False,计数器点位
+S7156,"Taecharungroj & Ntounis, 2025",C. Supervised prediction and interpretation,O3. Single-proxy activity,Figure S3,data_sample_display,case_illustration,False,计数器 400 m 缓冲区
+S0269,"Wang et al., 2025",B. Visual annotation-detection-aggregation,O3. Single-proxy activity,Fig. 1,framework_flowchart,framework,False,
+S0269,"Wang et al., 2025",B. Visual annotation-detection-aggregation,O3. Single-proxy activity,Fig. 2,study_area_map,context,False,街区
+S0269,"Wang et al., 2025",B. Visual annotation-detection-aggregation,O3. Single-proxy activity,Fig. 3,framework_flowchart,framework,False,
+S0269,"Wang et al., 2025",B. Visual annotation-detection-aggregation,O3. Single-proxy activity,Fig. 4,data_sample_display,data_input,False,单张图像
+S0269,"Wang et al., 2025",B. Visual annotation-detection-aggregation,O3. Single-proxy activity,Fig. 5,bar_column,data_input,False,
+S0269,"Wang et al., 2025",B. Visual annotation-detection-aggregation,O3. Single-proxy activity,Fig. 6,model_performance,prediction_performance,False,
+S0269,"Wang et al., 2025",B. Visual annotation-detection-aggregation,O3. Single-proxy activity,Fig. 7,cv_explanation,prediction_performance,False,单张图像
+S0269,"Wang et al., 2025",B. Visual annotation-detection-aggregation,O3. Single-proxy activity,Fig. 8,field_photo,case_illustration,False,单个空间
+S0269,"Wang et al., 2025",B. Visual annotation-detection-aggregation,O3. Single-proxy activity,Fig. 9,field_photo,case_illustration,False,单个空间
+S0269,"Wang et al., 2025",B. Visual annotation-detection-aggregation,O3. Single-proxy activity,Fig. 10,field_photo,case_illustration,False,单个空间
+S0269,"Wang et al., 2025",B. Visual annotation-detection-aggregation,O3. Single-proxy activity,Fig. 11,field_photo,case_illustration,False,单个空间
+S0269,"Wang et al., 2025",B. Visual annotation-detection-aggregation,O3. Single-proxy activity,Fig. 12,field_photo,case_illustration,False,单个空间
+S0269,"Wang et al., 2025",B. Visual annotation-detection-aggregation,O3. Single-proxy activity,Fig. 13,field_photo,case_illustration,False,单个空间
+S0269,"Wang et al., 2025",B. Visual annotation-detection-aggregation,O3. Single-proxy activity,Fig. 14,field_photo,case_illustration,False,单个空间
+S0269,"Wang et al., 2025",B. Visual annotation-detection-aggregation,O3. Single-proxy activity,Fig. 15,field_photo,case_illustration,False,单个空间
+S0269,"Wang et al., 2025",B. Visual annotation-detection-aggregation,O3. Single-proxy activity,Fig. 16,field_photo,case_illustration,False,单个空间
+S0269,"Wang et al., 2025",B. Visual annotation-detection-aggregation,O3. Single-proxy activity,Fig. 17,density_heat_map,spatial_association,False,50 m 格网/点位
+S0269,"Wang et al., 2025",B. Visual annotation-detection-aggregation,O3. Single-proxy activity,Fig. 18,model_performance,prediction_performance,False,50 m 格网
+S0269,"Wang et al., 2025",B. Visual annotation-detection-aggregation,O3. Single-proxy activity,Fig. 19,box_violin_distribution,descriptive_pattern,False,
+S0269,"Wang et al., 2025",B. Visual annotation-detection-aggregation,O3. Single-proxy activity,Fig. 20,feature_importance,explanation_drivers,False,
+S0269,"Wang et al., 2025",B. Visual annotation-detection-aggregation,O3. Single-proxy activity,Fig. 21,other,descriptive_pattern,False,
+S0269,"Wang et al., 2025",B. Visual annotation-detection-aggregation,O3. Single-proxy activity,Fig. 22,shap_summary,explanation_drivers,False,
+S0269,"Wang et al., 2025",B. Visual annotation-detection-aggregation,O3. Single-proxy activity,Fig. 23,feature_importance,explanation_drivers,False,
+S0269,"Wang et al., 2025",B. Visual annotation-detection-aggregation,O3. Single-proxy activity,Fig. 24,dependence_pdp,explanation_drivers,False,
+S0269,"Wang et al., 2025",B. Visual annotation-detection-aggregation,O3. Single-proxy activity,Fig. 25,dependence_pdp,explanation_drivers,False,
+S0269,"Wang et al., 2025",B. Visual annotation-detection-aggregation,O3. Single-proxy activity,Fig. 26,matrix_heatmap,explanation_drivers,False,
+S0269,"Wang et al., 2025",B. Visual annotation-detection-aggregation,O3. Single-proxy activity,Fig. 27,matrix_heatmap,explanation_drivers,False,
+S0269,"Wang et al., 2025",B. Visual annotation-detection-aggregation,O3. Single-proxy activity,Fig. 28,field_photo,case_illustration,False,单个建筑
+S4723,"Howell et al., 2026",F. Perceived-score transfer,O4. Perceived visual score,Fig. 1,choropleth_map,descriptive_pattern,False,CBG
+S4723,"Howell et al., 2026",F. Perceived-score transfer,O4. Perceived visual score,Fig. 2,other,validation_groundtruth,True,CBG
+S4723,"Howell et al., 2026",F. Perceived-score transfer,O4. Perceived visual score,Fig. 3,box_violin_distribution,validation_groundtruth,True,CBG
+S4723,"Howell et al., 2026",F. Perceived-score transfer,O4. Perceived visual score,Fig. 4,model_performance,prediction_performance,True,CBG
+S7460,"Chen et al., 2024",G. Multi-temporal and quasi-experimental,O7. Ratio and causal effect,Fig. 1,framework_flowchart,framework,False,
+S7460,"Chen et al., 2024",G. Multi-temporal and quasi-experimental,O7. Ratio and causal effect,Fig. 2,study_area_map,data_input,False,用地地块/建筑/POI 社区
+S7460,"Chen et al., 2024",G. Multi-temporal and quasi-experimental,O7. Ratio and causal effect,Fig. 3,hotspot_cluster_map,spatial_association,False,用地地块
+S7460,"Chen et al., 2024",G. Multi-temporal and quasi-experimental,O7. Ratio and causal effect,Fig. 4,other,explanation_drivers,False,
+S7460,"Chen et al., 2024",G. Multi-temporal and quasi-experimental,O7. Ratio and causal effect,Fig. 5,choropleth_map,case_illustration,False,用地地块
+S3110,"Miao et al., 2025",G. Multi-temporal and quasi-experimental,O6. Temporal change process,图 1,framework_flowchart,framework,False,
+S3110,"Miao et al., 2025",G. Multi-temporal and quasi-experimental,O6. Temporal change process,图 2,classification_map,typology_decision,False,100 m 栅格
+S3110,"Miao et al., 2025",G. Multi-temporal and quasi-experimental,O6. Temporal change process,图 3,change_map,temporal_change,False,100 m 栅格
+S3110,"Miao et al., 2025",G. Multi-temporal and quasi-experimental,O6. Temporal change process,图 4,shap_summary,explanation_drivers,False,
+S3110,"Miao et al., 2025",G. Multi-temporal and quasi-experimental,O6. Temporal change process,图 5,choropleth_map,typology_decision,False,100 m 栅格
+S0214,"Xiao et al., 2025",E. Unsupervised clustering and relative grading,O5. Relative benchmark (potential/peer),Fig. 1,study_area_map,context,False,
+S0214,"Xiao et al., 2025",E. Unsupervised clustering and relative grading,O5. Relative benchmark (potential/peer),Fig. 2,choropleth_map,data_input,False,自然街区
+S0214,"Xiao et al., 2025",E. Unsupervised clustering and relative grading,O5. Relative benchmark (potential/peer),Fig. 3,choropleth_map,data_input,False,自然街区
+S0214,"Xiao et al., 2025",E. Unsupervised clustering and relative grading,O5. Relative benchmark (potential/peer),Fig. 4,framework_flowchart,framework,False,
+S0214,"Xiao et al., 2025",E. Unsupervised clustering and relative grading,O5. Relative benchmark (potential/peer),Fig. 5,network_map,framework,False,自然街区
+S0214,"Xiao et al., 2025",E. Unsupervised clustering and relative grading,O5. Relative benchmark (potential/peer),Fig. 6,density_heat_map,descriptive_pattern,False,连续栅格
+S0214,"Xiao et al., 2025",E. Unsupervised clustering and relative grading,O5. Relative benchmark (potential/peer),Fig. 7,hotspot_cluster_map,spatial_association,False,自然街区
+S0214,"Xiao et al., 2025",E. Unsupervised clustering and relative grading,O5. Relative benchmark (potential/peer),Fig. 8,hotspot_cluster_map,spatial_association,False,自然街区
+S0214,"Xiao et al., 2025",E. Unsupervised clustering and relative grading,O5. Relative benchmark (potential/peer),Fig. 9,hotspot_cluster_map,spatial_association,False,自然街区
+S0214,"Xiao et al., 2025",E. Unsupervised clustering and relative grading,O5. Relative benchmark (potential/peer),Fig. 10,hotspot_cluster_map,spatial_association,False,自然街区
+S0214,"Xiao et al., 2025",E. Unsupervised clustering and relative grading,O5. Relative benchmark (potential/peer),Fig. 11,model_performance,typology_decision,False,
+S0214,"Xiao et al., 2025",E. Unsupervised clustering and relative grading,O5. Relative benchmark (potential/peer),Fig. 12,other,typology_decision,False,
+S0214,"Xiao et al., 2025",E. Unsupervised clustering and relative grading,O5. Relative benchmark (potential/peer),Fig. 13,classification_map,typology_decision,False,自然街区
+S0214,"Xiao et al., 2025",E. Unsupervised clustering and relative grading,O5. Relative benchmark (potential/peer),Fig. 14,radar,typology_decision,False,
+S1806,"Shen et al., 2026",G. Multi-temporal and quasi-experimental,O3. Single-proxy activity,Fig. 1,study_area_map,context,False,POI 点；同心缓冲带
+S1806,"Shen et al., 2026",G. Multi-temporal and quasi-experimental,O3. Single-proxy activity,Fig. 2,framework_flowchart,framework,False,
+S1806,"Shen et al., 2026",G. Multi-temporal and quasi-experimental,O3. Single-proxy activity,Fig. 3,line_timeseries,context,False,平衡区/区域
+S1806,"Shen et al., 2026",G. Multi-temporal and quasi-experimental,O3. Single-proxy activity,Fig. 4,line_timeseries,temporal_change,False,5 英里核心区
+S1806,"Shen et al., 2026",G. Multi-temporal and quasi-experimental,O3. Single-proxy activity,Fig. 5,line_timeseries,temporal_change,False,5 英里核心区
+S1806,"Shen et al., 2026",G. Multi-temporal and quasi-experimental,O3. Single-proxy activity,Fig. 6,other,temporal_change,False,
+S1806,"Shen et al., 2026",G. Multi-temporal and quasi-experimental,O3. Single-proxy activity,Fig. 7,other,spatial_association,True,3 英里距离带
+S1806,"Shen et al., 2026",G. Multi-temporal and quasi-experimental,O3. Single-proxy activity,Fig. 8,other,spatial_association,False,3 英里距离带
+S1806,"Shen et al., 2026",G. Multi-temporal and quasi-experimental,O3. Single-proxy activity,Fig. 9,other,descriptive_pattern,True,
+S1806,"Shen et al., 2026",G. Multi-temporal and quasi-experimental,O3. Single-proxy activity,Fig. 10,change_map,descriptive_pattern,False,POI 点
+S5163,"Wen et al., 2026",C. Supervised prediction and interpretation,O5. Relative benchmark (potential/peer),Fig. 1,study_area_map,context,False,
+S5163,"Wen et al., 2026",C. Supervised prediction and interpretation,O5. Relative benchmark (potential/peer),Fig. 2,framework_flowchart,framework,False,
+S5163,"Wen et al., 2026",C. Supervised prediction and interpretation,O5. Relative benchmark (potential/peer),Fig. 3,framework_flowchart,framework,False,800 m 滑动窗口
+S5163,"Wen et al., 2026",C. Supervised prediction and interpretation,O5. Relative benchmark (potential/peer),Fig. 4,choropleth_map,typology_decision,False,滑动窗口单元
+S5163,"Wen et al., 2026",C. Supervised prediction and interpretation,O5. Relative benchmark (potential/peer),Fig. 5,choropleth_map,data_input,False,滑动窗口单元
+S5163,"Wen et al., 2026",C. Supervised prediction and interpretation,O5. Relative benchmark (potential/peer),Fig. 6,model_performance,prediction_performance,False,
+S5163,"Wen et al., 2026",C. Supervised prediction and interpretation,O5. Relative benchmark (potential/peer),Fig. 7,shap_summary,explanation_drivers,False,
+S5163,"Wen et al., 2026",C. Supervised prediction and interpretation,O5. Relative benchmark (potential/peer),Fig. 8,dependence_pdp,explanation_drivers,True,
+S5163,"Wen et al., 2026",C. Supervised prediction and interpretation,O5. Relative benchmark (potential/peer),Fig. 9,dependence_pdp,explanation_drivers,False,
+S7178,"Li et al., 2025",C. Supervised prediction and interpretation,O3. Single-proxy activity,Figure 1,framework_flowchart,framework,False,
+S7178,"Li et al., 2025",C. Supervised prediction and interpretation,O3. Single-proxy activity,Figure 2,choropleth_map,descriptive_pattern,False,TAZ
+S7178,"Li et al., 2025",C. Supervised prediction and interpretation,O3. Single-proxy activity,Figure 3,shap_summary,explanation_drivers,False,
+S7178,"Li et al., 2025",C. Supervised prediction and interpretation,O3. Single-proxy activity,Figure 4,shap_summary,explanation_drivers,False,
+S7178,"Li et al., 2025",C. Supervised prediction and interpretation,O3. Single-proxy activity,Figure 5,shap_summary,explanation_drivers,False,
+S7178,"Li et al., 2025",C. Supervised prediction and interpretation,O3. Single-proxy activity,Figure 6,dependence_pdp,explanation_drivers,False,
+S7178,"Li et al., 2025",C. Supervised prediction and interpretation,O3. Single-proxy activity,Figure 7,dependence_pdp,explanation_drivers,False,
+S7178,"Li et al., 2025",C. Supervised prediction and interpretation,O3. Single-proxy activity,Figure 8,dependence_pdp,explanation_drivers,False,
+S7178,"Li et al., 2025",C. Supervised prediction and interpretation,O3. Single-proxy activity,Figure 9,dependence_pdp,explanation_drivers,False,
+S7178,"Li et al., 2025",C. Supervised prediction and interpretation,O3. Single-proxy activity,Figure 10,dependence_pdp,explanation_drivers,False,
+S7178,"Li et al., 2025",C. Supervised prediction and interpretation,O3. Single-proxy activity,Figure 11,dependence_pdp,explanation_drivers,False,
+S3419,"Stalder et al., 2024",G. Multi-temporal and quasi-experimental,O6. Temporal change process,Fig. 1,framework_flowchart,framework,False,
+S3419,"Stalder et al., 2024",G. Multi-temporal and quasi-experimental,O6. Temporal change process,Fig. 2,choropleth_map,validation_groundtruth,False,MSOA；机遇区
+S3419,"Stalder et al., 2024",G. Multi-temporal and quasi-experimental,O6. Temporal change process,Fig. 3,data_sample_display,case_illustration,False,街景点位
+S3419,"Stalder et al., 2024",G. Multi-temporal and quasi-experimental,O6. Temporal change process,Fig. 4,box_violin_distribution,validation_groundtruth,False,
+S3419,"Stalder et al., 2024",G. Multi-temporal and quasi-experimental,O6. Temporal change process,Fig. 5,other,descriptive_pattern,False,街景点位
+S0081,"Zhang et al., 2026",F. Perceived-score transfer,O4. Perceived visual score,Fig. 1,study_area_map,context,False,行政区
+S0081,"Zhang et al., 2026",F. Perceived-score transfer,O4. Perceived visual score,Fig. 2,data_sample_display,data_input,False,采样点
+S0081,"Zhang et al., 2026",F. Perceived-score transfer,O4. Perceived visual score,Fig. 3,framework_flowchart,framework,False,
+S0081,"Zhang et al., 2026",F. Perceived-score transfer,O4. Perceived visual score,Fig. 4,choropleth_map,descriptive_pattern,False,200 m 格网
+S0081,"Zhang et al., 2026",F. Perceived-score transfer,O4. Perceived visual score,Fig. 5a,feature_importance,explanation_drivers,False,
+S0081,"Zhang et al., 2026",F. Perceived-score transfer,O4. Perceived visual score,Fig. 5b,shap_summary,explanation_drivers,False,
+S0081,"Zhang et al., 2026",F. Perceived-score transfer,O4. Perceived visual score,Fig. 6 (a–o),local_coefficient_map,explanation_drivers,False,格网（尺寸未说明）
+S0081,"Zhang et al., 2026",F. Perceived-score transfer,O4. Perceived visual score,Fig. 7 (a–o),dependence_pdp,explanation_drivers,True,
+S0081,"Zhang et al., 2026",F. Perceived-score transfer,O4. Perceived visual score,Fig. 8 (a–o),dependence_pdp,explanation_drivers,False,
+S0081,"Zhang et al., 2026",F. Perceived-score transfer,O4. Perceived visual score,Fig. A1,matrix_heatmap,data_input,False,
+S0004,"Duan et al., 2020",A. Rule and index-based,O8. Object/boundary detection,Fig. 1,framework_flowchart,framework,False,
+S0004,"Duan et al., 2020",A. Rule and index-based,O8. Object/boundary detection,Fig. 2,classification_map,data_input,False,130 m 像元
+S0004,"Duan et al., 2020",A. Rule and index-based,O8. Object/boundary detection,Fig. 3,other,spatial_association,False,像元
+S0004,"Duan et al., 2020",A. Rule and index-based,O8. Object/boundary detection,Fig. 4,other,spatial_association,False,像元
+S0004,"Duan et al., 2020",A. Rule and index-based,O8. Object/boundary detection,Fig. 5,hotspot_cluster_map,spatial_association,False,130 m 像元
+S0004,"Duan et al., 2020",A. Rule and index-based,O8. Object/boundary detection,Fig. 6,classification_map,typology_decision,False,椭圆/缓冲区
+S0004,"Duan et al., 2020",A. Rule and index-based,O8. Object/boundary detection,Fig. 7,classification_map,case_illustration,False,单个商业区椭圆
+S0004,"Duan et al., 2020",A. Rule and index-based,O8. Object/boundary detection,Fig. 8 (a–f),classification_map,validation_groundtruth,False,椭圆
+S0004,"Duan et al., 2020",A. Rule and index-based,O8. Object/boundary detection,Fig. 9,other,uncertainty_sensitivity,True,
+S4045,"Li et al., 2023",B. Visual annotation-detection-aggregation,O1. Direct state observation,Fig. 1,study_area_map,context,False,道路
+S4045,"Li et al., 2023",B. Visual annotation-detection-aggregation,O1. Direct state observation,Fig. 2,data_sample_display,data_input,False,
+S4045,"Li et al., 2023",B. Visual annotation-detection-aggregation,O1. Direct state observation,Fig. 3,change_map,temporal_change,False,单体建筑点
+S4045,"Li et al., 2023",B. Visual annotation-detection-aggregation,O1. Direct state observation,Fig. 4,data_sample_display,case_illustration,False,
+S4045,"Li et al., 2023",B. Visual annotation-detection-aggregation,O1. Direct state observation,Fig. 5,data_sample_display,validation_groundtruth,False,单体建筑
+S4045,"Li et al., 2023",B. Visual annotation-detection-aggregation,O1. Direct state observation,Fig. 6,cv_explanation,prediction_performance,False,
+S0134,"Zhou et al., 2023",A. Rule and index-based,O3. Single-proxy activity,Fig. 1,framework_flowchart,framework,False,
+S0134,"Zhou et al., 2023",A. Rule and index-based,O3. Single-proxy activity,Fig. 2,study_area_map,context,False,城市
+S0134,"Zhou et al., 2023",A. Rule and index-based,O3. Single-proxy activity,Fig. 3,framework_flowchart,framework,False,1 km 渔网
+S0134,"Zhou et al., 2023",A. Rule and index-based,O3. Single-proxy activity,Fig. 4,framework_flowchart,framework,False,1 km 时空立方体
+S0134,"Zhou et al., 2023",A. Rule and index-based,O3. Single-proxy activity,Fig. 5,framework_flowchart,framework,False,
+S0134,"Zhou et al., 2023",A. Rule and index-based,O3. Single-proxy activity,Fig. 6,choropleth_map,descriptive_pattern,False,1 km 栅格
+S0134,"Zhou et al., 2023",A. Rule and index-based,O3. Single-proxy activity,Fig. 7,density_heat_map,descriptive_pattern,False,核密度栅格
+S0134,"Zhou et al., 2023",A. Rule and index-based,O3. Single-proxy activity,Fig. 8,line_timeseries,spatial_association,False,1 km 渔网
+S0134,"Zhou et al., 2023",A. Rule and index-based,O3. Single-proxy activity,Fig. 9,hotspot_cluster_map,spatial_association,False,1 km 渔网
+S0134,"Zhou et al., 2023",A. Rule and index-based,O3. Single-proxy activity,Fig. 10,hotspot_cluster_map,spatial_association,False,1 km 渔网
+S0134,"Zhou et al., 2023",A. Rule and index-based,O3. Single-proxy activity,Fig. 11,hotspot_cluster_map,temporal_change,False,1 km 渔网
+S0263,"Li & Long, 2024",B. Visual annotation-detection-aggregation,O1. Direct state observation,Fig. 1,study_area_map,context,False,区/镇
+S0263,"Li & Long, 2024",B. Visual annotation-detection-aggregation,O1. Direct state observation,Fig. 2,framework_flowchart,framework,False,
+S0263,"Li & Long, 2024",B. Visual annotation-detection-aggregation,O1. Direct state observation,Fig. 3,data_sample_display,data_input,False,街道点（约 25 m）
+S0263,"Li & Long, 2024",B. Visual annotation-detection-aggregation,O1. Direct state observation,Fig. 4,framework_flowchart,framework,False,
+S0263,"Li & Long, 2024",B. Visual annotation-detection-aggregation,O1. Direct state observation,Fig. 5,model_performance,prediction_performance,False,
+S0263,"Li & Long, 2024",B. Visual annotation-detection-aggregation,O1. Direct state observation,Fig. 6,density_heat_map,descriptive_pattern,False,核密度栅格
+S0263,"Li & Long, 2024",B. Visual annotation-detection-aggregation,O1. Direct state observation,Fig. 7,bar_column,descriptive_pattern,False,
+S0263,"Li & Long, 2024",B. Visual annotation-detection-aggregation,O1. Direct state observation,Fig. 8a,choropleth_map,descriptive_pattern,False,街道
+S0263,"Li & Long, 2024",B. Visual annotation-detection-aggregation,O1. Direct state observation,Fig. 8b–c,change_map,temporal_change,False,街道
+S0263,"Li & Long, 2024",B. Visual annotation-detection-aggregation,O1. Direct state observation,Fig. 9,data_sample_display,case_illustration,False,街段
+S0194,"Ma et al., 2021",F. Perceived-score transfer,O4. Perceived visual score,Fig. 1,study_area_map,context,False,市域
+S0194,"Ma et al., 2021",F. Perceived-score transfer,O4. Perceived visual score,Fig. 2,framework_flowchart,framework,False,
+S0194,"Ma et al., 2021",F. Perceived-score transfer,O4. Perceived visual score,Fig. 3,other,framework,False,
+S0194,"Ma et al., 2021",F. Perceived-score transfer,O4. Perceived visual score,Fig. 4,model_performance,prediction_performance,False,
+S0194,"Ma et al., 2021",F. Perceived-score transfer,O4. Perceived visual score,Fig. 5,cv_explanation,case_illustration,False,采样点
+S0194,"Ma et al., 2021",F. Perceived-score transfer,O4. Perceived visual score,Fig. 6,choropleth_map,descriptive_pattern,False,300 m 六边形
+S0194,"Ma et al., 2021",F. Perceived-score transfer,O4. Perceived visual score,Fig. 7,classification_map,typology_decision,False,采样点
+S0194,"Ma et al., 2021",F. Perceived-score transfer,O4. Perceived visual score,Fig. 8,other,validation_groundtruth,False,街道（subdistrict）
+S0194,"Ma et al., 2021",F. Perceived-score transfer,O4. Perceived visual score,Fig. 9,classification_map,validation_groundtruth,False,采样点/项目点
+S0194,"Ma et al., 2021",F. Perceived-score transfer,O4. Perceived visual score,Fig. 10,bar_column,temporal_change,False,街道（subdistrict）
+S0194,"Ma et al., 2021",F. Perceived-score transfer,O4. Perceived visual score,Fig. 11,other,descriptive_pattern,True,街段
+S0194,"Ma et al., 2021",F. Perceived-score transfer,O4. Perceived visual score,Fig. 12,data_sample_display,case_illustration,False,采样点
+S0194,"Ma et al., 2021",F. Perceived-score transfer,O4. Perceived visual score,Appendix Fig. 1,network_map,data_input,False,采样点
+S0194,"Ma et al., 2021",F. Perceived-score transfer,O4. Perceived visual score,Appendix Fig. 2,data_sample_display,data_input,False,采样点
+S0194,"Ma et al., 2021",F. Perceived-score transfer,O4. Perceived visual score,Appendix Fig. 3,framework_flowchart,framework,False,
+S6614,"Wang et al., 2026",C. Supervised prediction and interpretation,O8. Object/boundary detection,Fig. 1,study_area_map,context,False,市域
+S6614,"Wang et al., 2026",C. Supervised prediction and interpretation,O8. Object/boundary detection,Fig. 2,framework_flowchart,framework,False,
+S6614,"Wang et al., 2026",C. Supervised prediction and interpretation,O8. Object/boundary detection,Fig. 3a–c,box_violin_distribution,data_input,True,道路样本
+S6614,"Wang et al., 2026",C. Supervised prediction and interpretation,O8. Object/boundary detection,Fig. 3d,other,data_input,False,街区
+S6614,"Wang et al., 2026",C. Supervised prediction and interpretation,O8. Object/boundary detection,Fig. 4,data_sample_display,data_input,False,街区/街景点
+S6614,"Wang et al., 2026",C. Supervised prediction and interpretation,O8. Object/boundary detection,Fig. 5,density_heat_map,data_input,False,点/小区
+S6614,"Wang et al., 2026",C. Supervised prediction and interpretation,O8. Object/boundary detection,Fig. 6,framework_flowchart,framework,False,图节点
+S6614,"Wang et al., 2026",C. Supervised prediction and interpretation,O8. Object/boundary detection,Fig. 7a,model_performance,prediction_performance,False,
+S6614,"Wang et al., 2026",C. Supervised prediction and interpretation,O8. Object/boundary detection,Fig. 7b,other,prediction_performance,False,图节点
+S6614,"Wang et al., 2026",C. Supervised prediction and interpretation,O8. Object/boundary detection,Fig. 8a,classification_map,descriptive_pattern,False,街区
+S6614,"Wang et al., 2026",C. Supervised prediction and interpretation,O8. Object/boundary detection,Fig. 8b,bar_column,spatial_association,False,行政区
+S6614,"Wang et al., 2026",C. Supervised prediction and interpretation,O8. Object/boundary detection,Fig. 8c,box_violin_distribution,descriptive_pattern,True,行政区
+S6614,"Wang et al., 2026",C. Supervised prediction and interpretation,O8. Object/boundary detection,Fig. 9a,feature_importance,explanation_drivers,False,
+S6614,"Wang et al., 2026",C. Supervised prediction and interpretation,O8. Object/boundary detection,Fig. 9b,other,explanation_drivers,False,图节点
+S6614,"Wang et al., 2026",C. Supervised prediction and interpretation,O8. Object/boundary detection,Fig. 9c,network_map,explanation_drivers,False,图节点
+S6614,"Wang et al., 2026",C. Supervised prediction and interpretation,O8. Object/boundary detection,Fig. 10a–b,classification_map,validation_groundtruth,False,街区
+S6614,"Wang et al., 2026",C. Supervised prediction and interpretation,O8. Object/boundary detection,Fig. 10c–d,model_performance,prediction_performance,False,
+S0284,"Cui et al., 2022",A. Rule and index-based,O2. Composite index,Figure 1,study_area_map,context,False,县/街道/镇
+S0284,"Cui et al., 2022",A. Rule and index-based,O2. Composite index,Figure 2,other,context,False,县/街道/镇
+S0284,"Cui et al., 2022",A. Rule and index-based,O2. Composite index,Figure 3,other,descriptive_pattern,False,图斑中心
+S0284,"Cui et al., 2022",A. Rule and index-based,O2. Composite index,Figure 4,other,descriptive_pattern,False,图斑中心
+S0284,"Cui et al., 2022",A. Rule and index-based,O2. Composite index,Figure 5,other,descriptive_pattern,False,图斑中心
+S0284,"Cui et al., 2022",A. Rule and index-based,O2. Composite index,Figure 6,density_heat_map,spatial_association,False,栅格
+S0284,"Cui et al., 2022",A. Rule and index-based,O2. Composite index,Figure 7,density_heat_map,spatial_association,False,栅格
+S0284,"Cui et al., 2022",A. Rule and index-based,O2. Composite index,Figure 8,density_heat_map,spatial_association,False,栅格
+S0268,"Liu et al., 2026",C. Supervised prediction and interpretation,O3. Single-proxy activity,Figure 1,study_area_map,context,False,区/街道
+S0268,"Liu et al., 2026",C. Supervised prediction and interpretation,O3. Single-proxy activity,Figure 2,framework_flowchart,framework,False,
+S0268,"Liu et al., 2026",C. Supervised prediction and interpretation,O3. Single-proxy activity,Figure 3,classification_map,data_input,False,500 m 格网
+S0268,"Liu et al., 2026",C. Supervised prediction and interpretation,O3. Single-proxy activity,Figure 4a,feature_importance,explanation_drivers,False,
+S0268,"Liu et al., 2026",C. Supervised prediction and interpretation,O3. Single-proxy activity,Figure 4b,shap_summary,explanation_drivers,False,500 m 格网
+S0268,"Liu et al., 2026",C. Supervised prediction and interpretation,O3. Single-proxy activity,Figure 5,dependence_pdp,explanation_drivers,False,500 m 格网
+S0268,"Liu et al., 2026",C. Supervised prediction and interpretation,O3. Single-proxy activity,Figure 6,dependence_pdp,explanation_drivers,False,500 m 格网
+S0282,"Zhao et al., 2026",A. Rule and index-based,O2. Composite index,Figure 1,study_area_map,context,False,行政区
+S0282,"Zhao et al., 2026",A. Rule and index-based,O2. Composite index,Figure 2,framework_flowchart,framework,False,
+S0282,"Zhao et al., 2026",A. Rule and index-based,O2. Composite index,Figure 3,choropleth_map,data_input,False,1 km 格网
+S0282,"Zhao et al., 2026",A. Rule and index-based,O2. Composite index,Figure 4,radar,explanation_drivers,False,
+S0282,"Zhao et al., 2026",A. Rule and index-based,O2. Composite index,Figure 5,classification_map,typology_decision,False,1 km 格网
+S0282,"Zhao et al., 2026",A. Rule and index-based,O2. Composite index,Figure 6,bar_column,descriptive_pattern,False,行政区
+S0282,"Zhao et al., 2026",A. Rule and index-based,O2. Composite index,Figure 7,hotspot_cluster_map,spatial_association,False,1 km 格网
+S0102,"Li et al., 2022",A. Rule and index-based,O2. Composite index,Fig. 1,study_area_map,context,False,
+S0102,"Li et al., 2022",A. Rule and index-based,O2. Composite index,Fig. 2,framework_flowchart,framework,False,
+S0102,"Li et al., 2022",A. Rule and index-based,O2. Composite index,Fig. 3,data_sample_display,data_input,False,
+S0102,"Li et al., 2022",A. Rule and index-based,O2. Composite index,Fig. 4,choropleth_map,descriptive_pattern,False,街段
+S0102,"Li et al., 2022",A. Rule and index-based,O2. Composite index,Fig. 5,choropleth_map,data_input,False,街段
+S0103,"Xi et al., 2025",E. Unsupervised clustering and relative grading,O5. Relative benchmark (potential/peer),Fig. 1,framework_flowchart,framework,False,
+S0103,"Xi et al., 2025",E. Unsupervised clustering and relative grading,O5. Relative benchmark (potential/peer),Fig. 2,data_sample_display,validation_groundtruth,False,地块
+S0103,"Xi et al., 2025",E. Unsupervised clustering and relative grading,O5. Relative benchmark (potential/peer),Fig. 3,classification_map,descriptive_pattern,False,地块
+S0103,"Xi et al., 2025",E. Unsupervised clustering and relative grading,O5. Relative benchmark (potential/peer),Fig. 4,choropleth_map,descriptive_pattern,False,地块
+S0103,"Xi et al., 2025",E. Unsupervised clustering and relative grading,O5. Relative benchmark (potential/peer),Fig. 5,classification_map,typology_decision,False,地块
+S0103,"Xi et al., 2025",E. Unsupervised clustering and relative grading,O5. Relative benchmark (potential/peer),Fig. 6,classification_map,validation_groundtruth,False,地块/街区
+S0264,"Yu et al., 2025",B. Visual annotation-detection-aggregation,O5. Relative benchmark (potential/peer),Figure 1,framework_flowchart,framework,False,
+S0264,"Yu et al., 2025",B. Visual annotation-detection-aggregation,O5. Relative benchmark (potential/peer),Figure 2,framework_flowchart,framework,False,
+S0264,"Yu et al., 2025",B. Visual annotation-detection-aggregation,O5. Relative benchmark (potential/peer),Figure 3,framework_flowchart,framework,False,
+S0264,"Yu et al., 2025",B. Visual annotation-detection-aggregation,O5. Relative benchmark (potential/peer),Figure 4,study_area_map,context,False,地块
+S0264,"Yu et al., 2025",B. Visual annotation-detection-aggregation,O5. Relative benchmark (potential/peer),Figure 5,cv_explanation,data_input,False,街景采样点
+S0264,"Yu et al., 2025",B. Visual annotation-detection-aggregation,O5. Relative benchmark (potential/peer),Figure 6,classification_map,descriptive_pattern,False,地块
+S0264,"Yu et al., 2025",B. Visual annotation-detection-aggregation,O5. Relative benchmark (potential/peer),Figure 7,cv_explanation,case_illustration,True,建筑实例
+S0264,"Yu et al., 2025",B. Visual annotation-detection-aggregation,O5. Relative benchmark (potential/peer),Figure 8,data_sample_display,validation_groundtruth,False,地块
+S0264,"Yu et al., 2025",B. Visual annotation-detection-aggregation,O5. Relative benchmark (potential/peer),Figure 9,classification_map,descriptive_pattern,False,地块
+S0264,"Yu et al., 2025",B. Visual annotation-detection-aggregation,O5. Relative benchmark (potential/peer),Figure 10,choropleth_map,descriptive_pattern,False,地块
+S0264,"Yu et al., 2025",B. Visual annotation-detection-aggregation,O5. Relative benchmark (potential/peer),Figure 11,classification_map,typology_decision,False,地块
+S0264,"Yu et al., 2025",B. Visual annotation-detection-aggregation,O5. Relative benchmark (potential/peer),Figure 12,model_performance,prediction_performance,False,
+S0283,"Liu et al., 2025",E. Unsupervised clustering and relative grading,O5. Relative benchmark (potential/peer),Figure 1,framework_flowchart,framework,False,
+S0283,"Liu et al., 2025",E. Unsupervised clustering and relative grading,O5. Relative benchmark (potential/peer),Figure 2,matrix_heatmap,data_input,False,
+S0283,"Liu et al., 2025",E. Unsupervised clustering and relative grading,O5. Relative benchmark (potential/peer),Figure 3,classification_map,typology_decision,False,居住地块（AOI）
+S0283,"Liu et al., 2025",E. Unsupervised clustering and relative grading,O5. Relative benchmark (potential/peer),Figure 4,feature_importance,explanation_drivers,False,
+S0283,"Liu et al., 2025",E. Unsupervised clustering and relative grading,O5. Relative benchmark (potential/peer),Figure 5,shap_summary,explanation_drivers,False,
+S0076,"Marjanen et al., 2023",H. Longitudinal survey and qualitative,O1. Direct state observation,Fig. 1,study_area_map,context,False,
+S0076,"Marjanen et al., 2023",H. Longitudinal survey and qualitative,O1. Direct state observation,Fig. 2,field_photo,context,False,
+S0076,"Marjanen et al., 2023",H. Longitudinal survey and qualitative,O1. Direct state observation,Fig. 3,study_area_map,context,False,
+S0076,"Marjanen et al., 2023",H. Longitudinal survey and qualitative,O1. Direct state observation,Fig. 4,bar_column,descriptive_pattern,False,店铺单元
+S0076,"Marjanen et al., 2023",H. Longitudinal survey and qualitative,O1. Direct state observation,Fig. 5,classification_map,descriptive_pattern,False,店铺单元
+S0076,"Marjanen et al., 2023",H. Longitudinal survey and qualitative,O1. Direct state observation,Fig. 6,other,spatial_association,False,店铺单元
+S0076,"Marjanen et al., 2023",H. Longitudinal survey and qualitative,O1. Direct state observation,Fig. 7,classification_map,descriptive_pattern,False,店铺单元
+S0076,"Marjanen et al., 2023",H. Longitudinal survey and qualitative,O1. Direct state observation,Fig. 8,field_photo,case_illustration,False,
+S0076,"Marjanen et al., 2023",H. Longitudinal survey and qualitative,O1. Direct state observation,Fig. 9,field_photo,case_illustration,False,店铺单元
+S0076,"Marjanen et al., 2023",H. Longitudinal survey and qualitative,O1. Direct state observation,Fig. 10,field_photo,case_illustration,False,
+S0076,"Marjanen et al., 2023",H. Longitudinal survey and qualitative,O1. Direct state observation,Fig. 11,field_photo,case_illustration,False,
+S5170,"Ruan et al., 2025",C. Supervised prediction and interpretation,O3. Single-proxy activity,Fig. 1,framework_flowchart,framework,False,
+S5170,"Ruan et al., 2025",C. Supervised prediction and interpretation,O3. Single-proxy activity,Fig. 2,study_area_map,context,False,市域
+S5170,"Ruan et al., 2025",C. Supervised prediction and interpretation,O3. Single-proxy activity,Fig. 3,data_sample_display,data_input,False,建筑/道路/绿地要素
+S5170,"Ruan et al., 2025",C. Supervised prediction and interpretation,O3. Single-proxy activity,Fig. 4,matrix_heatmap,data_input,False,
+S5170,"Ruan et al., 2025",C. Supervised prediction and interpretation,O3. Single-proxy activity,Fig. 5,density_heat_map,descriptive_pattern,False,1 km 格网
+S5170,"Ruan et al., 2025",C. Supervised prediction and interpretation,O3. Single-proxy activity,Fig. 6,model_performance,prediction_performance,True,
+S5170,"Ruan et al., 2025",C. Supervised prediction and interpretation,O3. Single-proxy activity,Fig. 7,feature_importance,explanation_drivers,False,
+S5170,"Ruan et al., 2025",C. Supervised prediction and interpretation,O3. Single-proxy activity,Fig. 8,dependence_pdp,explanation_drivers,False,1 km 格网（样本点）
+S5170,"Ruan et al., 2025",C. Supervised prediction and interpretation,O3. Single-proxy activity,Fig. 9,dependence_pdp,explanation_drivers,False,1 km 格网（样本点）
+S5170,"Ruan et al., 2025",C. Supervised prediction and interpretation,O3. Single-proxy activity,Fig. 10,hotspot_cluster_map,typology_decision,True,1 km 格网
+S0258,"Yao et al., 2026",F. Perceived-score transfer,O4. Perceived visual score,Figure 1,study_area_map,context,False,研究区
+S0258,"Yao et al., 2026",F. Perceived-score transfer,O4. Perceived visual score,Figure 2,framework_flowchart,framework,False,
+S0258,"Yao et al., 2026",F. Perceived-score transfer,O4. Perceived visual score,Figure 3,matrix_heatmap,validation_groundtruth,True,
+S0258,"Yao et al., 2026",F. Perceived-score transfer,O4. Perceived visual score,Figure 4,choropleth_map,descriptive_pattern,False,50 m 街景采样点
+S0258,"Yao et al., 2026",F. Perceived-score transfer,O4. Perceived visual score,Figure 5,hotspot_cluster_map,spatial_association,False,街景采样点/街段
+S0258,"Yao et al., 2026",F. Perceived-score transfer,O4. Perceived visual score,Figure 6,classification_map,typology_decision,False,街段
+S0258,"Yao et al., 2026",F. Perceived-score transfer,O4. Perceived visual score,Figure 7,bar_column,explanation_drivers,False,
+S0258,"Yao et al., 2026",F. Perceived-score transfer,O4. Perceived visual score,Figure 8,bar_column,explanation_drivers,False,
+S0258,"Yao et al., 2026",F. Perceived-score transfer,O4. Perceived visual score,Figure 9,other,explanation_drivers,False,
+S0258,"Yao et al., 2026",F. Perceived-score transfer,O4. Perceived visual score,Figure 10,study_area_map,case_illustration,False,地段
+S0258,"Yao et al., 2026",F. Perceived-score transfer,O4. Perceived visual score,Figure 11,data_sample_display,case_illustration,False,地段
+S0276,"Cui et al., 2025",A. Rule and index-based,O2. Composite index,Figure 1,study_area_map,context,False,社区
+S0276,"Cui et al., 2025",A. Rule and index-based,O2. Composite index,Figure 2,choropleth_map,data_input,False,350 m / 500 m 格网
+S0276,"Cui et al., 2025",A. Rule and index-based,O2. Composite index,Figure 3,framework_flowchart,framework,False,
+S0276,"Cui et al., 2025",A. Rule and index-based,O2. Composite index,Figure 4,choropleth_map,descriptive_pattern,False,社区
+S0276,"Cui et al., 2025",A. Rule and index-based,O2. Composite index,Figure 5,choropleth_map,descriptive_pattern,False,社区
+S0276,"Cui et al., 2025",A. Rule and index-based,O2. Composite index,Figure 6,hotspot_cluster_map,spatial_association,False,社区
+S3572,"Ma, 2023",A. Rule and index-based,O2. Composite index,Fig. 1,study_area_map,context,False,研究区
+S3572,"Ma, 2023",A. Rule and index-based,O2. Composite index,Fig. 2,data_sample_display,data_input,False,50 m 采样点
+S3572,"Ma, 2023",A. Rule and index-based,O2. Composite index,Fig. 3,data_sample_display,data_input,False,
+S3572,"Ma, 2023",A. Rule and index-based,O2. Composite index,Fig. 4,data_sample_display,data_input,False,
+S3572,"Ma, 2023",A. Rule and index-based,O2. Composite index,Fig. 5,data_sample_display,data_input,False,
+S3572,"Ma, 2023",A. Rule and index-based,O2. Composite index,Fig. 6,framework_flowchart,framework,False,
+S3572,"Ma, 2023",A. Rule and index-based,O2. Composite index,Fig. 7,framework_flowchart,framework,False,
+S3572,"Ma, 2023",A. Rule and index-based,O2. Composite index,Fig. 8,cv_explanation,prediction_performance,False,单张街景
+S3572,"Ma, 2023",A. Rule and index-based,O2. Composite index,Fig. 9,framework_flowchart,framework,False,
+S3572,"Ma, 2023",A. Rule and index-based,O2. Composite index,Fig. 10,framework_flowchart,framework,False,
+S3572,"Ma, 2023",A. Rule and index-based,O2. Composite index,Fig. 11,data_sample_display,case_illustration,False,单张街景
+S3572,"Ma, 2023",A. Rule and index-based,O2. Composite index,Fig. 12,other,descriptive_pattern,False,行政区
+S3572,"Ma, 2023",A. Rule and index-based,O2. Composite index,Fig. 13,matrix_heatmap,descriptive_pattern,False,行政区（n=5）
+S3572,"Ma, 2023",A. Rule and index-based,O2. Composite index,Fig. 14,choropleth_map,descriptive_pattern,False,居住地块
+S3572,"Ma, 2023",A. Rule and index-based,O2. Composite index,Fig. 15,shap_summary,explanation_drivers,False,居住地块（样本点）
+S3024,"Yao et al., 2024",C. Supervised prediction and interpretation,O8. Object/boundary detection,Figure 1,study_area_map,context,False,市域/商业街点
+S3024,"Yao et al., 2024",C. Supervised prediction and interpretation,O8. Object/boundary detection,Figure 2,other,spatial_association,True,商业街点
+S3024,"Yao et al., 2024",C. Supervised prediction and interpretation,O8. Object/boundary detection,Figure 3,other,data_input,False,1 km 格网
+S3024,"Yao et al., 2024",C. Supervised prediction and interpretation,O8. Object/boundary detection,Figure 4,framework_flowchart,framework,False,
+S3024,"Yao et al., 2024",C. Supervised prediction and interpretation,O8. Object/boundary detection,Figure 5,other,explanation_drivers,False,
+S3024,"Yao et al., 2024",C. Supervised prediction and interpretation,O8. Object/boundary detection,Figure 6,density_heat_map,explanation_drivers,False,POI 点/密度栅格
+S3024,"Yao et al., 2024",C. Supervised prediction and interpretation,O8. Object/boundary detection,Figure 7,other,typology_decision,False,
+S3024,"Yao et al., 2024",C. Supervised prediction and interpretation,O8. Object/boundary detection,Figure 8,density_heat_map,explanation_drivers,False,POI 点/密度栅格
+S3024,"Yao et al., 2024",C. Supervised prediction and interpretation,O8. Object/boundary detection,Figure 9,classification_map,typology_decision,False,1 km 格网
+S0101,"Ni et al., 2023",G. Multi-temporal and quasi-experimental,O6. Temporal change process,Fig. 1,study_area_map,context,False,区/城市边界
+S0101,"Ni et al., 2023",G. Multi-temporal and quasi-experimental,O6. Temporal change process,Fig. 2,data_sample_display,data_input,False,样本点
+S0101,"Ni et al., 2023",G. Multi-temporal and quasi-experimental,O6. Temporal change process,Fig. 3,framework_flowchart,data_input,False,像元/地块
+S0101,"Ni et al., 2023",G. Multi-temporal and quasi-experimental,O6. Temporal change process,Fig. 4,framework_flowchart,framework,False,
+S0101,"Ni et al., 2023",G. Multi-temporal and quasi-experimental,O6. Temporal change process,Fig. 5,line_timeseries,case_illustration,False,单像元
+S0101,"Ni et al., 2023",G. Multi-temporal and quasi-experimental,O6. Temporal change process,Fig. 6,model_performance,uncertainty_sensitivity,False,
+S0101,"Ni et al., 2023",G. Multi-temporal and quasi-experimental,O6. Temporal change process,Fig. 7,classification_map,case_illustration,False,30 m像元
+S0101,"Ni et al., 2023",G. Multi-temporal and quasi-experimental,O6. Temporal change process,Fig. 8,line_timeseries,case_illustration,False,单像元
+S0101,"Ni et al., 2023",G. Multi-temporal and quasi-experimental,O6. Temporal change process,Fig. 9,choropleth_map,prediction_performance,True,区
+S0101,"Ni et al., 2023",G. Multi-temporal and quasi-experimental,O6. Temporal change process,Fig. 10,feature_importance,explanation_drivers,False,
+S0101,"Ni et al., 2023",G. Multi-temporal and quasi-experimental,O6. Temporal change process,Fig. 11,classification_map,typology_decision,False,30 m像元
+S0101,"Ni et al., 2023",G. Multi-temporal and quasi-experimental,O6. Temporal change process,Fig. 12,classification_map,case_illustration,False,30 m像元
+S0101,"Ni et al., 2023",G. Multi-temporal and quasi-experimental,O6. Temporal change process,Fig. 13,choropleth_map,descriptive_pattern,False,区
+S0101,"Ni et al., 2023",G. Multi-temporal and quasi-experimental,O6. Temporal change process,Fig. 14,bar_column,data_input,False,
+S0101,"Ni et al., 2023",G. Multi-temporal and quasi-experimental,O6. Temporal change process,Fig. 15,bar_column,prediction_performance,False,
+S0101,"Ni et al., 2023",G. Multi-temporal and quasi-experimental,O6. Temporal change process,Fig. 16,choropleth_map,prediction_performance,True,区
+S0101,"Ni et al., 2023",G. Multi-temporal and quasi-experimental,O6. Temporal change process,Fig. 17,change_map,temporal_change,False,30 m像元
+S0101,"Ni et al., 2023",G. Multi-temporal and quasi-experimental,O6. Temporal change process,Fig. 18,bar_column,temporal_change,True,
+S0101,"Ni et al., 2023",G. Multi-temporal and quasi-experimental,O6. Temporal change process,Fig. 19,line_timeseries,temporal_change,False,区
+S0101,"Ni et al., 2023",G. Multi-temporal and quasi-experimental,O6. Temporal change process,Fig. 20,change_map,context,False,城市扩张圈层
+S0101,"Ni et al., 2023",G. Multi-temporal and quasi-experimental,O6. Temporal change process,Fig. 21,bar_column,descriptive_pattern,False,EULUC地块类型
+S0279,"Zeng et al., 2025",B. Visual annotation-detection-aggregation,O1. Direct state observation,Figure 1,study_area_map,context,False,区县
+S0279,"Zeng et al., 2025",B. Visual annotation-detection-aggregation,O1. Direct state observation,Figure 2,data_sample_display,data_input,False,小区点
+S0279,"Zeng et al., 2025",B. Visual annotation-detection-aggregation,O1. Direct state observation,Figure 3,data_sample_display,data_input,False,
+S0279,"Zeng et al., 2025",B. Visual annotation-detection-aggregation,O1. Direct state observation,Figure 4,data_sample_display,data_input,False,
+S0279,"Zeng et al., 2025",B. Visual annotation-detection-aggregation,O1. Direct state observation,Figure 5,framework_flowchart,framework,False,栋/单元
+S0279,"Zeng et al., 2025",B. Visual annotation-detection-aggregation,O1. Direct state observation,Figure 6,data_sample_display,data_input,False,
+S0279,"Zeng et al., 2025",B. Visual annotation-detection-aggregation,O1. Direct state observation,Figure 7,framework_flowchart,framework,False,
+S0279,"Zeng et al., 2025",B. Visual annotation-detection-aggregation,O1. Direct state observation,Figure 8,map_3d,descriptive_pattern,False,小区
+S0279,"Zeng et al., 2025",B. Visual annotation-detection-aggregation,O1. Direct state observation,Figure 9,density_heat_map,descriptive_pattern,False,插值栅格
+S0279,"Zeng et al., 2025",B. Visual annotation-detection-aggregation,O1. Direct state observation,Figure 10,density_heat_map,spatial_association,False,核密度栅格
+S0279,"Zeng et al., 2025",B. Visual annotation-detection-aggregation,O1. Direct state observation,Figure 11,choropleth_map,context,False,未注明
+S0279,"Zeng et al., 2025",B. Visual annotation-detection-aggregation,O1. Direct state observation,Figure 12,data_sample_display,case_illustration,False,小区
+S0279,"Zeng et al., 2025",B. Visual annotation-detection-aggregation,O1. Direct state observation,Figure 13,data_sample_display,case_illustration,False,小区
+S0279,"Zeng et al., 2025",B. Visual annotation-detection-aggregation,O1. Direct state observation,Figure 14,data_sample_display,case_illustration,False,小区
+S0279,"Zeng et al., 2025",B. Visual annotation-detection-aggregation,O1. Direct state observation,Figure 15,data_sample_display,case_illustration,False,小区
+S0279,"Zeng et al., 2025",B. Visual annotation-detection-aggregation,O1. Direct state observation,Figure 16,data_sample_display,case_illustration,False,小区
+S0248,"Huang et al., 2025a",A. Rule and index-based,O2. Composite index,图1,framework_flowchart,framework,False,
+S0248,"Huang et al., 2025a",A. Rule and index-based,O2. Composite index,图2,framework_flowchart,framework,False,
+S0248,"Huang et al., 2025a",A. Rule and index-based,O2. Composite index,图3,choropleth_map,data_input,False,90 m栅格
+S0248,"Huang et al., 2025a",A. Rule and index-based,O2. Composite index,图4,typology_quadrant,framework,False,
+S0248,"Huang et al., 2025a",A. Rule and index-based,O2. Composite index,图5,study_area_map,context,False,区县/地块
+S0248,"Huang et al., 2025a",A. Rule and index-based,O2. Composite index,图6,choropleth_map,descriptive_pattern,False,90 m栅格
+S0248,"Huang et al., 2025a",A. Rule and index-based,O2. Composite index,图7,classification_map,descriptive_pattern,False,90 m栅格
+S0248,"Huang et al., 2025a",A. Rule and index-based,O2. Composite index,图8,classification_map,typology_decision,False,90 m栅格
+S0248,"Huang et al., 2025a",A. Rule and index-based,O2. Composite index,图9,classification_map,typology_decision,False,乡镇/街道
+S0291,"Jin et al., 2023",E. Unsupervised clustering and relative grading,O5. Relative benchmark (potential/peer),Figure 1,framework_flowchart,framework,False,
+S0291,"Jin et al., 2023",E. Unsupervised clustering and relative grading,O5. Relative benchmark (potential/peer),Figure 2,study_area_map,context,False,区
+S0291,"Jin et al., 2023",E. Unsupervised clustering and relative grading,O5. Relative benchmark (potential/peer),Figure 3,matrix_heatmap,data_input,False,
+S0291,"Jin et al., 2023",E. Unsupervised clustering and relative grading,O5. Relative benchmark (potential/peer),Figure 4,classification_map,descriptive_pattern,False,地块（TAZ 用地单元）
+S0291,"Jin et al., 2023",E. Unsupervised clustering and relative grading,O5. Relative benchmark (potential/peer),Figure 5,classification_map,descriptive_pattern,False,地块（TAZ 用地单元）
+S0291,"Jin et al., 2023",E. Unsupervised clustering and relative grading,O5. Relative benchmark (potential/peer),Figure 6,classification_map,descriptive_pattern,False,地块（TAZ 用地单元）
+S0291,"Jin et al., 2023",E. Unsupervised clustering and relative grading,O5. Relative benchmark (potential/peer),Figure 7,data_sample_display,validation_groundtruth,False,地块
+S0291,"Jin et al., 2023",E. Unsupervised clustering and relative grading,O5. Relative benchmark (potential/peer),Figure 8,feature_importance,explanation_drivers,False,
+S0291,"Jin et al., 2023",E. Unsupervised clustering and relative grading,O5. Relative benchmark (potential/peer),Figure 9,shap_summary,explanation_drivers,False,
+S1839,"Huang et al., 2025b",A. Rule and index-based,O2. Composite index,图1,framework_flowchart,framework,False,
+S1839,"Huang et al., 2025b",A. Rule and index-based,O2. Composite index,图2,study_area_map,context,False,圈层/500 m格网
+S1839,"Huang et al., 2025b",A. Rule and index-based,O2. Composite index,图3,other,temporal_change,False,POI点/500 m格网
+S1839,"Huang et al., 2025b",A. Rule and index-based,O2. Composite index,图4,hotspot_cluster_map,spatial_association,False,500 m格网
+S1839,"Huang et al., 2025b",A. Rule and index-based,O2. Composite index,图5,hotspot_cluster_map,spatial_association,False,500 m格网
+S1839,"Huang et al., 2025b",A. Rule and index-based,O2. Composite index,图6,choropleth_map,descriptive_pattern,False,500 m格网
+S1839,"Huang et al., 2025b",A. Rule and index-based,O2. Composite index,图7,choropleth_map,descriptive_pattern,False,500 m格网
+S1843,"Li & Wang, 2026",D. Explanatory regression,O3. Single-proxy activity,图1,line_timeseries,uncertainty_sensitivity,False,
+S0281,"Zhang et al., 2026",C. Supervised prediction and interpretation,O3. Single-proxy activity,Fig 1,framework_flowchart,framework,False,
+S0281,"Zhang et al., 2026",C. Supervised prediction and interpretation,O3. Single-proxy activity,Fig 2,study_area_map,context,False,街道/300 m格网
+S0281,"Zhang et al., 2026",C. Supervised prediction and interpretation,O3. Single-proxy activity,Fig 3,choropleth_map,descriptive_pattern,False,300 m格网
+S0281,"Zhang et al., 2026",C. Supervised prediction and interpretation,O3. Single-proxy activity,Fig 4,framework_flowchart,data_input,False,街景采样点
+S0281,"Zhang et al., 2026",C. Supervised prediction and interpretation,O3. Single-proxy activity,Fig 5,hotspot_cluster_map,spatial_association,False,300 m格网
+S0281,"Zhang et al., 2026",C. Supervised prediction and interpretation,O3. Single-proxy activity,Fig 6,feature_importance,explanation_drivers,False,
+S0281,"Zhang et al., 2026",C. Supervised prediction and interpretation,O3. Single-proxy activity,Fig 7,other,explanation_drivers,False,
+S0281,"Zhang et al., 2026",C. Supervised prediction and interpretation,O3. Single-proxy activity,Fig 8,framework_flowchart,framework,False,
+S0022,"Xu & Ehlers, 2022",A. Rule and index-based,O1. Direct state observation,Fig. 1,study_area_map,context,False,NUTS-3区
+S0022,"Xu & Ehlers, 2022",A. Rule and index-based,O1. Direct state observation,Fig. 2,framework_flowchart,framework,False,
+S0022,"Xu & Ehlers, 2022",A. Rule and index-based,O1. Direct state observation,Fig. 3,framework_flowchart,framework,False,
+S0022,"Xu & Ehlers, 2022",A. Rule and index-based,O1. Direct state observation,Fig. 4,density_heat_map,validation_groundtruth,False,帖子点/城市范围
+S0022,"Xu & Ehlers, 2022",A. Rule and index-based,O1. Direct state observation,Fig. 5,choropleth_map,validation_groundtruth,False,建筑/30 m像元
+S0022,"Xu & Ehlers, 2022",A. Rule and index-based,O1. Direct state observation,Fig. 6,classification_map,case_illustration,False,闲置地块多边形
+S0022,"Xu & Ehlers, 2022",A. Rule and index-based,O1. Direct state observation,Fig. 7,classification_map,case_illustration,False,闲置地块多边形
+S0022,"Xu & Ehlers, 2022",A. Rule and index-based,O1. Direct state observation,Fig. 8,classification_map,case_illustration,False,闲置地块多边形
+S0022,"Xu & Ehlers, 2022",A. Rule and index-based,O1. Direct state observation,Fig. 9,change_map,validation_groundtruth,False,棕地地块
+S0022,"Xu & Ehlers, 2022",A. Rule and index-based,O1. Direct state observation,Fig. A.1,framework_flowchart,framework,False,
+S0022,"Xu & Ehlers, 2022",A. Rule and index-based,O1. Direct state observation,Fig. A.2,framework_flowchart,framework,False,
+S0022,"Xu & Ehlers, 2022",A. Rule and index-based,O1. Direct state observation,Fig. A.3,framework_flowchart,framework,False,
+S0022,"Xu & Ehlers, 2022",A. Rule and index-based,O1. Direct state observation,Fig. A.4,framework_flowchart,framework,False,
+S0022,"Xu & Ehlers, 2022",A. Rule and index-based,O1. Direct state observation,Fig. A.5,classification_map,case_illustration,False,闲置地块多边形
+S0022,"Xu & Ehlers, 2022",A. Rule and index-based,O1. Direct state observation,Fig. A.6,classification_map,case_illustration,False,闲置地块多边形
+S1625,"Wang & Long, 2026",B. Visual annotation-detection-aggregation,O1. Direct state observation,Fig. 1,framework_flowchart,framework,False,
+S1625,"Wang & Long, 2026",B. Visual annotation-detection-aggregation,O1. Direct state observation,Fig. 2,cv_explanation,validation_groundtruth,False,2520×2520像素切片
+S1625,"Wang & Long, 2026",B. Visual annotation-detection-aggregation,O1. Direct state observation,Fig. 3,framework_flowchart,typology_decision,False,1 km格网/自然城市
+S1625,"Wang & Long, 2026",B. Visual annotation-detection-aggregation,O1. Direct state observation,Fig. 4,classification_map,typology_decision,False,1 km格网/UVL地块
+S1625,"Wang & Long, 2026",B. Visual annotation-detection-aggregation,O1. Direct state observation,Fig. 5,scatter_correlation,descriptive_pattern,False,自然城市
+S1625,"Wang & Long, 2026",B. Visual annotation-detection-aggregation,O1. Direct state observation,Fig. 6,box_violin_distribution,descriptive_pattern,False,自然城市
+S1625,"Wang & Long, 2026",B. Visual annotation-detection-aggregation,O1. Direct state observation,Fig. 7,scatter_correlation,descriptive_pattern,True,自然城市
+S1625,"Wang & Long, 2026",B. Visual annotation-detection-aggregation,O1. Direct state observation,Fig. 8,classification_map,descriptive_pattern,False,自然城市
+S1625,"Wang & Long, 2026",B. Visual annotation-detection-aggregation,O1. Direct state observation,Fig. 9,scatter_correlation,spatial_association,False,自然城市
+S0148,"Ding et al., 2020",A. Rule and index-based,O2. Composite index,图1,study_area_map,context,False,县/中心城区
+S0148,"Ding et al., 2020",A. Rule and index-based,O2. Composite index,图2,classification_map,data_input,False,评价单元
+S0148,"Ding et al., 2020",A. Rule and index-based,O2. Composite index,图3,classification_map,typology_decision,False,评价单元
+S0148,"Ding et al., 2020",A. Rule and index-based,O2. Composite index,图4,classification_map,typology_decision,False,评价单元
+S0220,"Yue et al., 2019",A. Rule and index-based,O2. Composite index,Fig. 1,framework_flowchart,framework,False,
+S0220,"Yue et al., 2019",A. Rule and index-based,O2. Composite index,Fig. 2,study_area_map,context,False,街道
+S0220,"Yue et al., 2019",A. Rule and index-based,O2. Composite index,Fig. 3,choropleth_map,descriptive_pattern,False,街道
+S0220,"Yue et al., 2019",A. Rule and index-based,O2. Composite index,Fig. 4,other,typology_decision,False,街道
+S0220,"Yue et al., 2019",A. Rule and index-based,O2. Composite index,Fig. 5,choropleth_map,validation_groundtruth,False,街道
+S0220,"Yue et al., 2019",A. Rule and index-based,O2. Composite index,Fig. 6,scatter_correlation,validation_groundtruth,False,街道
+S0220,"Yue et al., 2019",A. Rule and index-based,O2. Composite index,Fig. 7,data_sample_display,case_illustration,False,街区
+S3436,"Nathvani et al., 2025",B. Visual annotation-detection-aggregation,O3. Single-proxy activity,Fig. 1,study_area_map,context,False,站点
+S3436,"Nathvani et al., 2025",B. Visual annotation-detection-aggregation,O3. Single-proxy activity,Fig. 2,bar_column,framework,False,
+S3436,"Nathvani et al., 2025",B. Visual annotation-detection-aggregation,O3. Single-proxy activity,Fig. 3,data_sample_display,data_input,False,400 m缓冲
+S3436,"Nathvani et al., 2025",B. Visual annotation-detection-aggregation,O3. Single-proxy activity,Fig. 4,scatter_correlation,explanation_drivers,True,站点
+S3436,"Nathvani et al., 2025",B. Visual annotation-detection-aggregation,O3. Single-proxy activity,Fig. 5,other,explanation_drivers,True,站点
+S3436,"Nathvani et al., 2025",B. Visual annotation-detection-aggregation,O3. Single-proxy activity,Fig. 6,other,explanation_drivers,True,站点
+S3436,"Nathvani et al., 2025",B. Visual annotation-detection-aggregation,O3. Single-proxy activity,Fig. 7,other,uncertainty_sensitivity,False,缓冲半径
+S3436,"Nathvani et al., 2025",B. Visual annotation-detection-aggregation,O3. Single-proxy activity,Fig. 8,other,uncertainty_sensitivity,True,站点
+S3436,"Nathvani et al., 2025",B. Visual annotation-detection-aggregation,O3. Single-proxy activity,Appendix Fig. A,cv_explanation,data_input,False,
+S3436,"Nathvani et al., 2025",B. Visual annotation-detection-aggregation,O3. Single-proxy activity,Appendix Fig. B,scatter_correlation,descriptive_pattern,False,站点/EA
+S3436,"Nathvani et al., 2025",B. Visual annotation-detection-aggregation,O3. Single-proxy activity,Appendix Fig. C,other,uncertainty_sensitivity,True,站点
+S3436,"Nathvani et al., 2025",B. Visual annotation-detection-aggregation,O3. Single-proxy activity,Appendix Fig. D/E,scatter_correlation,uncertainty_sensitivity,True,站点
+S3436,"Nathvani et al., 2025",B. Visual annotation-detection-aggregation,O3. Single-proxy activity,Appendix Fig. F,other,uncertainty_sensitivity,True,站点
+S3436,"Nathvani et al., 2025",B. Visual annotation-detection-aggregation,O3. Single-proxy activity,Appendix Fig. G,choropleth_map,descriptive_pattern,False,站点
+S3436,"Nathvani et al., 2025",B. Visual annotation-detection-aggregation,O3. Single-proxy activity,Appendix Fig. H,scatter_correlation,explanation_drivers,True,站点
+S0280,"Tang & Ta, 2022",D. Explanatory regression,O3. Single-proxy activity,Fig. 1,study_area_map,context,False,
+S0280,"Tang & Ta, 2022",D. Explanatory regression,O3. Single-proxy activity,Fig. 2,framework_flowchart,framework,False,
+S0280,"Tang & Ta, 2022",D. Explanatory regression,O3. Single-proxy activity,Fig. 3,classification_map,descriptive_pattern,False,500 m 格网
+S0280,"Tang & Ta, 2022",D. Explanatory regression,O3. Single-proxy activity,Fig. 4,choropleth_map,descriptive_pattern,False,500 m 格网
+S0280,"Tang & Ta, 2022",D. Explanatory regression,O3. Single-proxy activity,Fig. 5,change_map,temporal_change,False,500 m 格网
+S0280,"Tang & Ta, 2022",D. Explanatory regression,O3. Single-proxy activity,Fig. 6,line_timeseries,temporal_change,False,功能区
+S0280,"Tang & Ta, 2022",D. Explanatory regression,O3. Single-proxy activity,Fig. 7,matrix_heatmap,explanation_drivers,False,功能区
+S0050,"Kim et al., 2025",F. Perceived-score transfer,O4. Perceived visual score,Fig. 1,study_area_map,context,False,商圈
+S0050,"Kim et al., 2025",F. Perceived-score transfer,O4. Perceived visual score,Fig. 2,framework_flowchart,framework,False,
+S0050,"Kim et al., 2025",F. Perceived-score transfer,O4. Perceived visual score,Fig. 3,framework_flowchart,data_input,False,街景点/商圈
+S0050,"Kim et al., 2025",F. Perceived-score transfer,O4. Perceived visual score,Fig. 4,choropleth_map,descriptive_pattern,False,商圈
+S0050,"Kim et al., 2025",F. Perceived-score transfer,O4. Perceived visual score,Fig. 5,data_sample_display,case_illustration,False,商圈
+S0050,"Kim et al., 2025",F. Perceived-score transfer,O4. Perceived visual score,Appendix 2,data_sample_display,data_input,False,
+S8560,"Alpherts et al., 2025",G. Multi-temporal and quasi-experimental,O6. Temporal change process,Figure 1,data_sample_display,case_illustration,False,全景位置
+S8560,"Alpherts et al., 2025",G. Multi-temporal and quasi-experimental,O6. Temporal change process,Figure 2,data_sample_display,data_input,False,全景聚类
+S8560,"Alpherts et al., 2025",G. Multi-temporal and quasi-experimental,O6. Temporal change process,Figure 3,framework_flowchart,framework,False,
+S8560,"Alpherts et al., 2025",G. Multi-temporal and quasi-experimental,O6. Temporal change process,Figure 4,data_sample_display,data_input,False,
+S8560,"Alpherts et al., 2025",G. Multi-temporal and quasi-experimental,O6. Temporal change process,Figure 5,data_sample_display,validation_groundtruth,False,全景聚类
+S8560,"Alpherts et al., 2025",G. Multi-temporal and quasi-experimental,O6. Temporal change process,Figure 6,cv_explanation,prediction_performance,False,
+S8560,"Alpherts et al., 2025",G. Multi-temporal and quasi-experimental,O6. Temporal change process,Figure 7,choropleth_map,spatial_association,False,街区（neighbourhood）/wijk
+S8560,"Alpherts et al., 2025",G. Multi-temporal and quasi-experimental,O6. Temporal change process,Figure A.1,other,data_input,False,全景聚类
+S8560,"Alpherts et al., 2025",G. Multi-temporal and quasi-experimental,O6. Temporal change process,Figure A.2,cv_explanation,case_illustration,False,全景位置
+S8560,"Alpherts et al., 2025",G. Multi-temporal and quasi-experimental,O6. Temporal change process,Figure A.3,cv_explanation,case_illustration,False,全景位置
+S0152,"Liu et al., 2020",A. Rule and index-based,O3. Single-proxy activity,Fig. 1,study_area_map,context,False,北京市/区
+S0152,"Liu et al., 2020",A. Rule and index-based,O3. Single-proxy activity,Fig. 2a,choropleth_map,data_input,False,130 m 像元
+S0152,"Liu et al., 2020",A. Rule and index-based,O3. Single-proxy activity,Fig. 2b,map_3d,data_input,False,130 m 像元
+S0152,"Liu et al., 2020",A. Rule and index-based,O3. Single-proxy activity,Fig. 3,density_heat_map,data_input,False,130 m 栅格
+S0152,"Liu et al., 2020",A. Rule and index-based,O3. Single-proxy activity,Fig. 4,framework_flowchart,framework,False,
+S0152,"Liu et al., 2020",A. Rule and index-based,O3. Single-proxy activity,Fig. 5,framework_flowchart,framework,False,
+S0152,"Liu et al., 2020",A. Rule and index-based,O3. Single-proxy activity,Fig. 6,density_heat_map,descriptive_pattern,False,130 m 栅格
+S0152,"Liu et al., 2020",A. Rule and index-based,O3. Single-proxy activity,Fig. 7,classification_map,typology_decision,False,UNLS 斑块
+S0152,"Liu et al., 2020",A. Rule and index-based,O3. Single-proxy activity,Fig. 8,choropleth_map,descriptive_pattern,False,区（据正文推断）
+S0152,"Liu et al., 2020",A. Rule and index-based,O3. Single-proxy activity,Fig. 9a,other,uncertainty_sensitivity,True,
+S0152,"Liu et al., 2020",A. Rule and index-based,O3. Single-proxy activity,Fig. 9b,classification_map,uncertainty_sensitivity,False,UNLS 斑块
+S0152,"Liu et al., 2020",A. Rule and index-based,O3. Single-proxy activity,Fig. 10,other,uncertainty_sensitivity,True,UNLS 斑块
+S0152,"Liu et al., 2020",A. Rule and index-based,O3. Single-proxy activity,Fig. 11,other,uncertainty_sensitivity,True,
+S0288,"Du et al., 2018",D. Explanatory regression,O1. Direct state observation,Fig. 1,study_area_map,context,False,普查区
+S0288,"Du et al., 2018",D. Explanatory regression,O1. Direct state observation,Fig. 2,classification_map,data_input,False,地块
+S0288,"Du et al., 2018",D. Explanatory regression,O1. Direct state observation,Fig. 3,framework_flowchart,framework,False,
+S0288,"Du et al., 2018",D. Explanatory regression,O1. Direct state observation,Fig. 4,other,data_input,False,
+S0288,"Du et al., 2018",D. Explanatory regression,O1. Direct state observation,Fig. 5,data_sample_display,data_input,False,0.92 m 像元
+S0288,"Du et al., 2018",D. Explanatory regression,O1. Direct state observation,Fig. 6,feature_importance,explanation_drivers,False,
+S0288,"Du et al., 2018",D. Explanatory regression,O1. Direct state observation,Fig. 7,feature_importance,explanation_drivers,False,
+S0288,"Du et al., 2018",D. Explanatory regression,O1. Direct state observation,Fig. 8a,choropleth_map,descriptive_pattern,False,普查区
+S0288,"Du et al., 2018",D. Explanatory regression,O1. Direct state observation,Fig. 8b,choropleth_map,prediction_performance,True,普查区
+S0288,"Du et al., 2018",D. Explanatory regression,O1. Direct state observation,Fig. 9,field_photo,case_illustration,False,
+S0231,"Naik et al., 2017",F. Perceived-score transfer,O4. Perceived visual score,Fig. 1A,framework_flowchart,framework,False,
+S0231,"Naik et al., 2017",F. Perceived-score transfer,O4. Perceived visual score,Fig. 1B–D,data_sample_display,case_illustration,False,街段
+S0231,"Naik et al., 2017",F. Perceived-score transfer,O4. Perceived visual score,Fig. 2,scatter_correlation,explanation_drivers,False,普查区（分组汇总）
+S0231,"Naik et al., 2017",F. Perceived-score transfer,O4. Perceived visual score,Fig. 3,choropleth_map,spatial_association,False,普查区（据正文推断）
+S0273,"Deng & Ma, 2015",D. Explanatory regression,O1. Direct state observation,Fig. 1,study_area_map,context,False,研究区
+S0273,"Deng & Ma, 2015",D. Explanatory regression,O1. Direct state observation,Fig. 2,framework_flowchart,framework,False,
+S0273,"Deng & Ma, 2015",D. Explanatory regression,O1. Direct state observation,Fig. 3,data_sample_display,case_illustration,False,地块
+S0273,"Deng & Ma, 2015",D. Explanatory regression,O1. Direct state observation,Fig. 4,data_sample_display,data_input,False,地块/像元
+S0273,"Deng & Ma, 2015",D. Explanatory regression,O1. Direct state observation,Fig. 5,other,framework,False,地块缓冲区
+S0139,"Wang et al., 2024",B. Visual annotation-detection-aggregation,O1. Direct state observation,图 1,framework_flowchart,framework,False,
+S0139,"Wang et al., 2024",B. Visual annotation-detection-aggregation,O1. Direct state observation,图 2,classification_map,descriptive_pattern,False,塌陷区多边形/行政区
+S0139,"Wang et al., 2024",B. Visual annotation-detection-aggregation,O1. Direct state observation,图 3,framework_flowchart,framework,False,
+S0139,"Wang et al., 2024",B. Visual annotation-detection-aggregation,O1. Direct state observation,图 4,change_map,temporal_change,False,像元/空地斑块
+S0139,"Wang et al., 2024",B. Visual annotation-detection-aggregation,O1. Direct state observation,图 5,choropleth_map,descriptive_pattern,False,行政区、道路段
+S0139,"Wang et al., 2024",B. Visual annotation-detection-aggregation,O1. Direct state observation,图 6,classification_map,descriptive_pattern,False,建筑点位
+S0113,"Hu & Zhuang, 2024",B. Visual annotation-detection-aggregation,O1. Direct state observation,Fig. 1,study_area_map,context,False,行政区
+S0113,"Hu & Zhuang, 2024",B. Visual annotation-detection-aggregation,O1. Direct state observation,Fig. 2,framework_flowchart,framework,False,
+S0113,"Hu & Zhuang, 2024",B. Visual annotation-detection-aggregation,O1. Direct state observation,Fig. 3,data_sample_display,data_input,False,影像样片
+S0113,"Hu & Zhuang, 2024",B. Visual annotation-detection-aggregation,O1. Direct state observation,Fig. 4,framework_flowchart,framework,False,
+S0113,"Hu & Zhuang, 2024",B. Visual annotation-detection-aggregation,O1. Direct state observation,Fig. 5,framework_flowchart,framework,False,
+S0113,"Hu & Zhuang, 2024",B. Visual annotation-detection-aggregation,O1. Direct state observation,Fig. 6,cv_explanation,validation_groundtruth,False,512×512 图块
+S0113,"Hu & Zhuang, 2024",B. Visual annotation-detection-aggregation,O1. Direct state observation,Fig. 7,cv_explanation,validation_groundtruth,False,影像局部
+S0113,"Hu & Zhuang, 2024",B. Visual annotation-detection-aggregation,O1. Direct state observation,Fig. 8,classification_map,temporal_change,False,像素（1 m）
+S0113,"Hu & Zhuang, 2024",B. Visual annotation-detection-aggregation,O1. Direct state observation,Fig. 9,bar_column,temporal_change,False,行政区
+S0113,"Hu & Zhuang, 2024",B. Visual annotation-detection-aggregation,O1. Direct state observation,Fig. 10,classification_map,descriptive_pattern,False,像素（1 m）
+S0113,"Hu & Zhuang, 2024",B. Visual annotation-detection-aggregation,O1. Direct state observation,Fig. 11,classification_map,descriptive_pattern,False,像素（1 m）
+S0016,"Zhao et al., 2025",G. Multi-temporal and quasi-experimental,O2. Composite index,Fig. 1,framework_flowchart,framework,False,
+S0016,"Zhao et al., 2025",G. Multi-temporal and quasi-experimental,O2. Composite index,Fig. 2,study_area_map,context,False,历史街区
+S0016,"Zhao et al., 2025",G. Multi-temporal and quasi-experimental,O2. Composite index,Fig. 3,framework_flowchart,framework,False,
+S0016,"Zhao et al., 2025",G. Multi-temporal and quasi-experimental,O2. Composite index,Fig. 4,framework_flowchart,data_input,False,
+S0016,"Zhao et al., 2025",G. Multi-temporal and quasi-experimental,O2. Composite index,Fig. 5,density_heat_map,temporal_change,False,渔网格网
+S0016,"Zhao et al., 2025",G. Multi-temporal and quasi-experimental,O2. Composite index,Fig. 6,density_heat_map,temporal_change,False,渔网格网
+S0016,"Zhao et al., 2025",G. Multi-temporal and quasi-experimental,O2. Composite index,Fig. 7,density_heat_map,temporal_change,False,渔网格网
+S0016,"Zhao et al., 2025",G. Multi-temporal and quasi-experimental,O2. Composite index,Fig. 8,density_heat_map,temporal_change,False,渔网格网
+S0016,"Zhao et al., 2025",G. Multi-temporal and quasi-experimental,O2. Composite index,Fig. 9,other,descriptive_pattern,False,
+S0016,"Zhao et al., 2025",G. Multi-temporal and quasi-experimental,O2. Composite index,Fig. 10,line_timeseries,validation_groundtruth,False,
+S0016,"Zhao et al., 2025",G. Multi-temporal and quasi-experimental,O2. Composite index,Fig. 11,bar_column,temporal_change,False,街区
+S0016,"Zhao et al., 2025",G. Multi-temporal and quasi-experimental,O2. Composite index,Fig. 12,scatter_correlation,explanation_drivers,False,街区/格网
+S0016,"Zhao et al., 2025",G. Multi-temporal and quasi-experimental,O2. Composite index,Fig. 13,scatter_correlation,explanation_drivers,False,格网
+S0177,"Liu et al., 2024",D. Explanatory regression,O3. Single-proxy activity,Fig. 1,study_area_map,context,False,市/区
+S0177,"Liu et al., 2024",D. Explanatory regression,O3. Single-proxy activity,Fig. 2,density_heat_map,descriptive_pattern,False,栅格
+S0177,"Liu et al., 2024",D. Explanatory regression,O3. Single-proxy activity,Fig. 3,classification_map,data_input,False,350 m 格网
+S0177,"Liu et al., 2024",D. Explanatory regression,O3. Single-proxy activity,Fig. 4,classification_map,descriptive_pattern,False,350 m 格网/研究区
+S0177,"Liu et al., 2024",D. Explanatory regression,O3. Single-proxy activity,Fig. 5,choropleth_map,descriptive_pattern,False,350 m 格网
+S0177,"Liu et al., 2024",D. Explanatory regression,O3. Single-proxy activity,Fig. 6,line_timeseries,explanation_drivers,False,
+S0125,"Zhang et al., 2024",A. Rule and index-based,O2. Composite index,Fig. 1,framework_flowchart,framework,False,
+S0125,"Zhang et al., 2024",A. Rule and index-based,O2. Composite index,Fig. 2,framework_flowchart,framework,False,
+S0125,"Zhang et al., 2024",A. Rule and index-based,O2. Composite index,Fig. 3,classification_map,case_illustration,False,耕地图斑
+S0125,"Zhang et al., 2024",A. Rule and index-based,O2. Composite index,Fig. 4,framework_flowchart,framework,False,
+S0125,"Zhang et al., 2024",A. Rule and index-based,O2. Composite index,Fig. 5,other,case_illustration,False,规划单元/地块
+S0125,"Zhang et al., 2024",A. Rule and index-based,O2. Composite index,Fig. 6,framework_flowchart,framework,False,
+S0125,"Zhang et al., 2024",A. Rule and index-based,O2. Composite index,Fig. 7,classification_map,case_illustration,False,地块
+S0125,"Zhang et al., 2024",A. Rule and index-based,O2. Composite index,Fig. 8,framework_flowchart,framework,False,
+S0125,"Zhang et al., 2024",A. Rule and index-based,O2. Composite index,Fig. 9,classification_map,case_illustration,False,元胞
