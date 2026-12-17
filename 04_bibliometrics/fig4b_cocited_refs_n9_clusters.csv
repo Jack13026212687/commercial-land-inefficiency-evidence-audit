@@ -1,0 +1,10 @@
+﻿id,size,silhouette,mean_year,median_year,label,llr_terms,n_citing
+0,25,0.096,2002.4,2015,high street / resilience,"['high street', 'resilience', 'attractiveness', 'retail', 'retail', 'e-commerce', 'high street', 'high']",158
+1,23,0.347,2018.8,2020,urban vitality / built environment,"['urban vitality', 'vitality', 'built environment', 'built', 'built environment', 'environment', 'travel', 'relationship']",109
+2,22,0.306,2007.7,2018,urban vitality / relationship,"['vitality', 'urban vitality', 'built environment', 'built', 'built environment', 'environment', 'vibrancy', 'relationship']",172
+3,20,0.337,2017.7,2021,urban vitality / nonlinear,"['vitality', 'urban vitality', 'built environment', 'built environment', 'built', 'environment', 'nonlinear', 'machine learning']",98
+4,20,0.056,2010.0,2015,retail / gentrification,"['retail', 'gentrification', 'retail', 'attractiveness', 'resilience', 'gentrification', 'shopping mall', 'agglomeration']",115
+5,18,0.325,2005.8,2010,street centrality / spaces,"['street centrality', 'spaces', 'retail stores', 'street', 'shopping mall', 'sustainable development', 'public space', 'spatial accessibility']",125
+6,11,0.472,2004.6,2006,resilience / retail planning,"['resilience', 'resilience', 'retail resilience', 'urban resilience', 'high street', 'retail planning', 'inner city', 'centers']",75
+7,10,0.486,2009.4,2014,urban vitality / travel,"['urban vitality', 'built environment', 'travel', 'built environment', 'built', 'vitality', 'environment', 'density']",74
+8,9,0.649,2018.9,2020,high street / town centre,"['high street', 'high', 'resilience', 'high streets', 'high street', 'town centre', 'vacancy', 'attractiveness']",56

@@ -32,7 +32,13 @@ def main() -> None:
         sys.exit(0)
     df1 = pd.read_csv(Path(sys.argv[1]))
     df2 = pd.read_csv(Path(sys.argv[2]))
-    merged = df1.merge(df2, on="record_id", suffixes=("_1", "_2"))
+    if df1["record_id"].duplicated().any() or df2["record_id"].duplicated().any():
+        raise ValueError("Duplicate record_id values detected; deduplicate before computing agreement.")
+    ids1, ids2 = set(df1["record_id"]), set(df2["record_id"])
+    only1, only2 = len(ids1 - ids2), len(ids2 - ids1)
+    if only1 or only2:
+        print(f"Warning: unmatched record_id counts (coder1_only={only1}, coder2_only={only2}); computing on {len(ids1 & ids2)} shared records.")
+    merged = df1.merge(df2, on="record_id", suffixes=("_1", "_2"), validate="one_to_one")
     fields = sys.argv[3:] or ["scale", "validation", "dim_potential", "dim_vitality", "dim_efficiency"]
     for f in fields:
         c1, c2 = f"{f}_1", f"{f}_2"

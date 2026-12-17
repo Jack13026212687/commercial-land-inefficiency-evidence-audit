@@ -47,7 +47,7 @@ Cross-database and cross-source duplicate pairs deduplicated at the coding merge
 Records awaiting full-text access or publication-type verification (`record_id`, `year`, `title`, `venue`, `doi`, `access_status`, `provisional_status`, `notes`). Excluded from the N = 451 main tally.
 
 ### `stratified_verification_sample_n60.csv` (60 rows)
-Stratified random verification sample drawn from N = 451 by region group and relevance tier (`seed = 20261115`), containing bibliographic identifiers and baseline coded fields (`scale`, `concept`, `dim_potential`, `dim_vitality`, `dim_efficiency`, `data`, `method_family`, `method_main`, `validation`, `output`).
+Stratified random verification sample drawn from N = 451 by region group and relevance tier (`seed = 20261115`), containing bibliographic identifiers, baseline coded fields (`scale`, `concept`, `dim_potential`, `dim_vitality`, `dim_efficiency`, `data`, `method_family`, `method_main`, `validation`, `output`), and the originating extraction tag (`coder`: `model_v2` = 57 LLM-assisted title/abstract extractions; `v1` = 3 baseline full-text entries, retained verbatim for provenance transparency).
 
 ### `oa_fulltext_validation_audit_n15.csv` (15 rows)
 Full-text validation audit on the 15 open-access papers within the 60-record sample (`record_id`, `doi`, `abstract_coded_validation`, `fulltext_coded_validation`, `fulltext_evidence_note`), used to quantify underestimation of validation reporting in abstracts (9/15 validated; 2/15 = 13.3% field/external, 95% Wilson CI 3.7%–37.9%).
@@ -71,7 +71,7 @@ Full-text validation audit on the 15 open-access papers within the 60-record sam
 | `method_family`, `method_main`, `algorithm` | Analytical family (`index`, `spatial_stat`, `regression`, `ML`, `CV`, `GNN_MLLM`, `causal`, `qualitative`, `efficiency_model`, `other`), primary family, and reported algorithm text |
 | `validation` | Highest coded validation tier (`none`, `internal`, `field`, `external`) |
 | `output`, `metric` | Identification output form and extracted summary metrics where reported |
-| `coding_basis`, `coding_workflow` | Coding source (`abstract`, `title`, `fulltext`) and workflow (`manual_fulltext`, `assisted_title_abstract`) |
+| `coding_basis`, `coding_workflow` | Coding source (`abstract`, `title`, `fulltext`) and workflow (`manual_fulltext` = 22 full-text coded entries; `assisted_title_abstract` = 429 LLM-assisted structured title/abstract extractions subject to author verification; retained verbatim for methodological transparency) |
 
 ### `china_vs_intl_fisher_holm_n40.csv` (40 rows)
 Two-sided Fisher's exact tests and Holm-Bonferroni adjusted p-values comparing Chinese (`n <= 128`) and international (`n <= 318`) studies across 40 concept, PVE dimension, scale, validation, data-source, and method-family indicators (19/40 significant at Holm p < 0.05).
@@ -80,7 +80,7 @@ Two-sided Fisher's exact tests and Holm-Bonferroni adjusted p-values comparing C
 Top 20 data-source combinations and counts used in Fig. 6b (`data_combination`, `study_count`, `n_data_types`).
 
 ### `deep58_methodological_appraisal.csv` (58 rows x 24 columns)
-Structured full-text appraisal table covering the 58 in-depth empirical studies (`study_id`, `citation`, `year`, `journal`, `doi`, `sample_group` [`direct`/`method`], `in_n451_corpus`, `operationalization_type` [`O1`–`O8`], `pipeline_archetype` [`A`–`H`], `aims`, `temporal_design`, `target_concept`, `dim_potential`, `dim_vitality`, `dim_efficiency`, `indicator_weighting`, `rule_type`, `rule_justified` [`partly`/`no`/`not_applicable`], `validation_type`, `n_figures`, `open_data` [`yes`/`partial`/`no`], `open_code` [`yes`/`no`], `named_software_tools`, `adjudication_note`).
+Structured full-text appraisal table covering the 58 in-depth empirical studies (`study_id`, `citation`, `year`, `journal`, `doi`, `sample_group` [`direct`/`method`], `in_n451_corpus` [`True` = 22 studies overlapping `N = 451`; `False` = 36 external method-transfer studies], `operationalization_type` [`O1`–`O8`], `pipeline_archetype` [`A`–`H`], `aims`, `temporal_design`, `target_concept`, `dim_potential`, `dim_vitality`, `dim_efficiency`, `indicator_weighting`, `rule_type`, `rule_justified` [`partly`/`no`/`not_applicable`], `validation_type`, `n_figures`, `open_data` [`yes`/`partial`/`no`], `open_code` [`yes`/`no`], `named_software_tools`, `adjudication_note`).
 
 ### `deep58_figure_audit_n540.csv` (540 rows x 9 columns)
 Figure-level visual evidence audit across the 57 illustrated full-text studies (`study_id`, `citation`, `pipeline_archetype`, `operationalization_type`, `figure_id`, `chart_type`, `evidence_function`, `shows_uncertainty`, `spatial_unit`).
@@ -89,7 +89,7 @@ Figure-level visual evidence audit across the 57 illustrated full-text studies (
 Aggregated counts of named GIS, statistical, ML/DL, and map API tools extracted across the 58 full-text studies (`tool_key`, `tool_name`, `category`, `study_count`, `study_ids`). Twenty-one studies name no specific tool (`unspecified`).
 
 ### `accuracy_extracts_n113.csv` (113 rows x 11 columns)
-Reported quantitative accuracy metrics across 40 of the 58 full-text studies (11 inside `N = 451`): `study_id`, `citation`, `archetype_code`, `validation_type`, `metric_class` (`OA`, `Kappa`, `F`, `R2`, `AUC`, `mAP`, `Recall`), `metric_value`, `out_of_sample`, `is_transfer`, `in_n451_corpus`, `evidence_tier` (`0` = in-sample/unspecified, `1` = internal holdout/CV, `2` = field check, `3` = external/transfer), and `metric_note`.
+Reported quantitative accuracy metrics across 40 of the 58 full-text studies (11 inside `N = 451`, 29 external transfer studies): `study_id`, `citation`, `archetype_code`, `validation_type`, `metric_class` (`OA`, `Kappa`, `F`, `R2`, `AUC`, `mAP`, `mIoU`, `Recall`), `metric_value`, `out_of_sample`, `is_transfer`, `in_n451_corpus`, `evidence_tier` (`0` = in-sample/unspecified, `1` = internal holdout/CV, `2` = field check, `3` = external/transfer), and `metric_note`.
 
 ---
 
@@ -97,4 +97,5 @@ Reported quantitative accuracy metrics across 40 of the 58 full-text studies (11
 
 - `w1r_wos_accession_numbers_n564.txt`: 564 Web of Science Core Collection `UT` accession numbers comprising the `W1-R` corpus (200 core + 364 peripheral; 563 with identifiable author addresses).
 - `w1r_country_nodes_n64.csv` & `w1r_country_edges_n126.csv`: Country/region node attributes (64 units) and co-authorship link weights (126 edges) for Fig. 3a.
-- `vosviewer_keywords_*` (`n = 66`, occurrence >= 7, 5 clusters) & `vosviewer_cocited_refs_*` (co-cited references, citations >= 9): VOSviewer 1.6.21 derived node/link CSVs and native `.txt` map/network files for Fig. 4a–b. Note: `vosviewer_cocited_refs_nodes.csv` retains all 159 threshold-passing nodes prior to dropping one unlinked outlier in the 158-node plotted layout.
+- `vosviewer_keywords_*` (`n = 66`, occurrence >= 7, 5 clusters): VOSviewer 1.6.21 derived keyword node/link CSVs and native `.txt` map/network files for Fig. 4a.
+- `fig4b_cocited_refs_n158_nodes.csv` (158 co-cited references, citations >= 9; top node `Jacobs J (1961)` with 120 citations), `fig4b_cocited_refs_n9_clusters.csv` (9 clusters, modularity `Q = 0.811`, silhouette `S = 0.296`), and native VOSviewer files `vosviewer_cocited_refs_n158_map.txt` & `vosviewer_cocited_refs_n158_network.txt` for Fig. 4b. (Replaces the mismatched 159-node/2-cluster raw DOI export shipped in `v1.0.0`.)

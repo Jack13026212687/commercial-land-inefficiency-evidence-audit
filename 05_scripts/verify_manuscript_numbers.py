@@ -172,6 +172,8 @@ def main() -> None:
 
     d58 = pd.read_csv(ROOT / "03_coding_and_appraisal" / "deep58_methodological_appraisal.csv")
     assert len(d58) == 58
+    assert int(d58["in_n451_corpus"].sum()) == 22, f"Expected 22 in_n451_corpus=True, got {d58['in_n451_corpus'].sum()}"
+    assert int((~d58["in_n451_corpus"]).sum()) == 36, f"Expected 36 in_n451_corpus=False, got {(~d58['in_n451_corpus']).sum()}"
     n_rules = int((d58["rule_type"] != "none").sum())
     rj = d58[d58["rule_type"] != "none"]["rule_justified"].value_counts().to_dict()
     n_rel = int(d58["operationalization_type"].str.startswith("O5").sum())
@@ -204,13 +206,24 @@ def main() -> None:
     acc = pd.read_csv(ROOT / "03_coding_and_appraisal" / "accuracy_extracts_n113.csv")
     assert len(acc) == 113 and acc["study_id"].nunique() == 40
     assert acc[acc["in_n451_corpus"]]["study_id"].nunique() == 11
+    # Cross-table foreign-key check: deep58 in_n451_corpus must match accuracy_extracts_n113 on every study
+    d58_map = dict(zip(d58["study_id"], d58["in_n451_corpus"]))
+    for sid, flag in zip(acc["study_id"], acc["in_n451_corpus"]):
+        assert sid in d58_map and bool(d58_map[sid]) == bool(flag), f"in_n451_corpus mismatch on {sid}"
+    # Verify UpSet n_data_types integrity
+    upset = pd.read_csv(ROOT / "03_coding_and_appraisal" / "data_method_combinations_upset.csv")
+    for _, urow in upset.iterrows():
+        expected_k = len([t for t in str(urow["data_combination"]).split(";") if t.strip()])
+        assert int(urow["n_data_types"]) == expected_k, f"UpSet count mismatch on {urow['data_combination']}"
     oa_m = round(float(acc[acc["metric_class"] == "OA"].groupby("study_id")["metric_value"].median().median()), 3)
     kp_m = round(float(acc[acc["metric_class"] == "Kappa"].groupby("study_id")["metric_value"].median().median()), 3)
-    f_m = round(float(acc[acc["metric_class"] == "F"].groupby("study_id")["metric_value"].median().median()), 3)
+    f_raw = float(acc[acc["metric_class"] == "F"].groupby("study_id")["metric_value"].median().median())
+    f_m = round(f_raw, 3)
     r2_oos_m = round(float(acc[(acc["metric_class"] == "R2") & (acc["out_of_sample"])].groupby("study_id")["metric_value"].median().median()), 3)
     assert (oa_m, kp_m, f_m, r2_oos_m) == (0.850, 0.710, 0.808, 0.744)
     print("\n=== Reported Accuracy Extracts (113 values, 40 studies, 11 in N=451) ===")
-    print(f"Study-median medians: OA={oa_m:.3f} (k=15), Kappa={kp_m:.3f} (k=7), F-score={f_m:.3f} (k=6), R^2_oos={r2_oos_m:.3f} (k=15) [OK]")
+    print(f"Cross-table in_n451_corpus consistency (deep58 <-> n113): 40/40 studies, 113/113 rows [OK]")
+    print(f"Study-median medians: OA={oa_m:.3f} (k=15), Kappa={kp_m:.3f} (k=7), F-score={f_raw:.4f} (k=6), R^2_oos={r2_oos_m:.3f} (k=15) [OK]")
 
     bd = pd.read_csv(ROOT / "01_search_strategies" / "benchmark_recall_diagnostic.csv")
     in_en = bd[(bd["scope"] == "in") & (bd["lang"] == "en")]
@@ -218,11 +231,24 @@ def main() -> None:
     assert (hit_en, len(in_en)) == (10, 14)
     print(f"\n=== Benchmark Recall ===\nIn-scope English benchmark recall: {hit_en}/{len(in_en)} [OK]")
 
+    for qf in [
+        "query_wos_core_v2.txt",
+        "query_scopus_v2.txt",
+        "query_openalex_en_v2.txt",
+        "query_semantic_scholar_v2.txt",
+        "query_cnki_zh_v2.txt",
+    ]:
+        assert (ROOT / "01_search_strategies" / qf).exists(), f"Missing search query file: {qf}"
+
     uts = [l.strip() for l in (ROOT / "04_bibliometrics" / "w1r_wos_accession_numbers_n564.txt").read_text(encoding="utf-8").splitlines() if l.strip()]
     cn_nodes = pd.read_csv(ROOT / "04_bibliometrics" / "w1r_country_nodes_n64.csv")
     kw_nodes = pd.read_csv(ROOT / "04_bibliometrics" / "vosviewer_keywords_nodes_n66.csv")
+    ref_nodes = pd.read_csv(ROOT / "04_bibliometrics" / "fig4b_cocited_refs_n158_nodes.csv")
+    ref_clus = pd.read_csv(ROOT / "04_bibliometrics" / "fig4b_cocited_refs_n9_clusters.csv")
     assert len(uts) == 564 and len(cn_nodes) == 64 and len(kw_nodes) == 66
-    print(f"\n=== Bibliometrics (W1-R) ===\nWoS UT records: {len(uts)}; Countries/regions: {len(cn_nodes)}; Keywords (>=7): {len(kw_nodes)} [OK]")
+    assert len(ref_nodes) == 158 and len(ref_clus) == 9
+    assert ref_nodes.iloc[0]["label"] == "Jacobs J (1961)" and int(ref_nodes.iloc[0]["citations"]) == 120
+    print(f"\n=== Bibliometrics (W1-R) ===\nWoS UT records: {len(uts)}; Countries/regions: {len(cn_nodes)}; Keywords (>=7): {len(kw_nodes)}; Fig. 4b co-cited refs: {len(ref_nodes)} nodes, {len(ref_clus)} clusters [OK]")
     print("\nALL MANUSCRIPT CHECKS AND RECOMPUTATIONS PASSED.")
 
 

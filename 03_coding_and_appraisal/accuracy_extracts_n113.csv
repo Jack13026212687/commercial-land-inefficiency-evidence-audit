@@ -22,7 +22,7 @@ S0102,"Li et al., 2022",A,none,R2,0.409,False,False,False,0,Social/economic/cult
 S0103,"Xi et al., 2025",E,internal,R2,0.944,True,False,True,1,BP neural network residential/industrial/commercial R^2 (7:3 split)
 S0103,"Xi et al., 2025",E,internal,R2,0.922,True,False,True,1,BP neural network residential/industrial/commercial R^2 (7:3 split)
 S0103,"Xi et al., 2025",E,internal,R2,0.928,True,False,True,1,BP neural network residential/industrial/commercial R^2 (7:3 split)
-S0113,"Hu & Zhuang, 2024",B,internal,mAP,0.698,True,False,False,1,Segformer mIoU 0.698 (temporal extrapolation test set)
+S0113,"Hu & Zhuang, 2024",B,internal,mIoU,0.698,True,False,False,1,Segformer mIoU 0.698 (temporal extrapolation test set)
 S0113,"Hu & Zhuang, 2024",B,internal,F,0.816,True,False,False,1,Segformer mDice 0.816
 S0139,"Wang et al., 2024",B,field,F,0.888,True,False,True,2,"F2 score: urban vacant land 88.8%, spatial disorder 71.1%, derelict buildings 82.3%"
 S0139,"Wang et al., 2024",B,field,F,0.711,True,False,True,2,"F2 score: urban vacant land 88.8%, spatial disorder 71.1%, derelict buildings 82.3%"
