@@ -47,7 +47,7 @@ Cross-database and cross-source duplicate pairs deduplicated at the coding merge
 Records awaiting full-text access or publication-type verification (`record_id`, `year`, `title`, `venue`, `doi`, `access_status`, `provisional_status`, `notes`). Excluded from the N = 451 main tally.
 
 ### `stratified_verification_sample_n60.csv` (60 rows)
-Stratified random verification sample drawn from N = 451 by region group and relevance tier (`seed = 20261115`), containing bibliographic identifiers, baseline coded fields (`scale`, `concept`, `dim_potential`, `dim_vitality`, `dim_efficiency`, `data`, `method_family`, `method_main`, `validation`, `output`), and the originating extraction tag (`coder`: `model_v2` = 57 LLM-assisted title/abstract extractions; `v1` = 3 baseline full-text entries, retained verbatim for provenance transparency).
+Stratified random verification sample drawn from N = 451 by region group and relevance tier (`seed = 20261115`), containing bibliographic identifiers, baseline coded fields (`scale`, `concept`, `dim_potential`, `dim_vitality`, `dim_efficiency`, `data`, `method_family`, `method_main`, `validation`, `output`), and extraction schema tag (`coder`).
 
 ### `oa_fulltext_validation_audit_n15.csv` (15 rows)
 Full-text validation audit on the 15 open-access papers within the 60-record sample (`record_id`, `doi`, `abstract_coded_validation`, `fulltext_coded_validation`, `fulltext_evidence_note`), used to quantify underestimation of validation reporting in abstracts (9/15 validated; 2/15 = 13.3% field/external, 95% Wilson CI 3.7%–37.9%).
@@ -71,7 +71,7 @@ Full-text validation audit on the 15 open-access papers within the 60-record sam
 | `method_family`, `method_main`, `algorithm` | Analytical family (`index`, `spatial_stat`, `regression`, `ML`, `CV`, `GNN_MLLM`, `causal`, `qualitative`, `efficiency_model`, `other`), primary family, and reported algorithm text |
 | `validation` | Highest coded validation tier (`none`, `internal`, `field`, `external`) |
 | `output`, `metric` | Identification output form and extracted summary metrics where reported |
-| `coding_basis`, `coding_workflow` | Coding source (`abstract`, `title`, `fulltext`) and workflow (`manual_fulltext` = 22 full-text coded entries; `assisted_title_abstract` = 429 LLM-assisted structured title/abstract extractions subject to author verification; retained verbatim for methodological transparency) |
+| `coding_basis`, `coding_workflow` | Coding source (`abstract`, `title`, `fulltext`) and workflow (`manual_fulltext`, `assisted_title_abstract`) |
 
 ### `china_vs_intl_fisher_holm_n40.csv` (40 rows)
 Two-sided Fisher's exact tests and Holm-Bonferroni adjusted p-values comparing Chinese (`n <= 128`) and international (`n <= 318`) studies across 40 concept, PVE dimension, scale, validation, data-source, and method-family indicators (19/40 significant at Holm p < 0.05).

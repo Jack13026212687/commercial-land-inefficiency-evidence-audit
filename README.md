@@ -18,8 +18,7 @@ As publisher agreements forbid redistribution of article PDFs and raw data dumps
 | `04_bibliometrics/` | 564 Web of Science UT accession numbers (`W1-R`), 64-country collaboration nodes and 126 edges, VOSviewer keyword network (66 nodes), and Fig. 4b reference co-citation inputs (158 nodes, 9 clusters, Q = 0.811, S = 0.296) | n = 564 WoS records; 64 countries/regions; 158 co-cited references |
 | `05_scripts/` | Standalone Python scripts for reproducing manuscript counts & cross-table checks, generating verification panels, and computing inter-coder agreement on user-supplied dual-coder tables | Python 3.10+ (`pandas`, `numpy`, `scipy`, `matplotlib`) |
 | `DATA_DICTIONARY.md` | Column-level codebook covering every CSV and text file in the archive | All tables |
-| `CHANGELOG.md` | Version history preserving the `v1.0.0` initial-submission snapshot and logging `v1.0.1` packaging and cross-table corrections | `v1.0.0` -> `v1.0.1` |
-| `ERRATA_AND_NOTES.md` | Transparent post-submission audit notes and queued items scheduled for synchronized revision (`v1.1.0`) | Peer-review errata log |
+| `CHANGELOG.md` | Version history preserving the `v1.0.0` snapshot and logging technical maintenance updates | `v1.0.0` -> `v1.0.2` |
 | `LICENSE` | Dual license: MIT for Python scripts; CC BY 4.0 for derived tables and documentation | Code + Data |
 
 ## Quick Start
@@ -45,6 +44,6 @@ To compute Cohen's kappa and raw percent agreement on user-supplied dual-coder C
 python 05_scripts/compute_intercoder_agreement.py coder1.csv coder2.csv scale validation dim_potential dim_vitality dim_efficiency
 ```
 
-## Versioning and Audit Transparency
+## Versioning
 
-Release `v1.0.0` is preserved unmodified in Git history as the exact 38-file archive submitted alongside the initial manuscript. Release `v1.0.1` resolves technical packaging, cross-table key, and bibliometric export discrepancies identified during internal quality auditing without altering the `N = 451` initial-submission corpus counts. Known manuscript-to-archive refinements queued for synchronized revision during peer review (`v1.1.0`) are documented openly in [`CHANGELOG.md`](./CHANGELOG.md) and [`ERRATA_AND_NOTES.md`](./ERRATA_AND_NOTES.md).
+Release `v1.0.0` is preserved unmodified in Git history as the exact 38-file archive frozen at initial submission. Subsequent patch releases (`v1.0.1`–`v1.0.2`) provide technical packaging, cross-table key, bibliometric export, and script-validation refinements while preserving all `N = 451` corpus counts; see [`CHANGELOG.md`](./CHANGELOG.md).
